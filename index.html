@@ -889,6 +889,75 @@ table.t tr.sum td{background:#f3e8cc!important}
   body.sp-print .spdoc .spt thead{display:table-header-group}
 }
 
+
+/* ---------- Service Profile แบบเว็บแอป ---------- */
+.sp-two{display:grid;gap:20px;grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:22px}
+@media(max-width:900px){.sp-two{grid-template-columns:1fr}}
+.sp-p{margin:0;line-height:1.75;font-size:15px}
+.sp-sub{display:flex;align-items:center;gap:10px;margin:6px 0 12px;font-family:var(--f-head);font-weight:700;font-size:17px;color:var(--navy2)}
+.sp-sub::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
+.sp-res .num{font-size:clamp(26px,3.4vw,34px)}
+.sp-ratio{font-size:12.5px;color:var(--muted);margin-top:2px}
+.sp-intro{margin:0 0 14px;color:var(--ink-2);line-height:1.75}
+.sp-grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));margin-bottom:22px}
+.sp-grid.one{grid-template-columns:1fr}
+.sp-card{padding:16px 18px 14px;--cs:44px}
+.sp-ch{display:flex;gap:10px;align-items:flex-start;margin-bottom:8px}
+.sp-ch .tag,.now-item .tag{flex:none}
+.sp-ch .tag{font-family:var(--f-deco);font-weight:700;font-size:13px;color:var(--gold-l);min-width:38px;height:34px;padding:0 6px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(180deg,#183273,#0c1b46)}
+.sp-ch b{font-family:var(--f-head);font-size:16.5px;line-height:1.45;color:var(--navy2);padding-top:4px}
+.sp-card.risk .sp-ch .tag{background:linear-gradient(180deg,#b3261e,#7d1a14);color:#fff2c6}
+.sp-ul{margin:0;padding-left:20px;font-size:14.5px;line-height:1.6}
+.sp-ul li{margin:2px 0}
+.sp-ul li::marker{color:var(--gold)}
+.sp-k{font-family:var(--f-th);font-size:12.5px;font-weight:700;color:var(--gold-d);margin:4px 0 2px}
+.sp-kp{display:grid;gap:10px 18px;grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:1000px){.sp-kp{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.sp-kp{grid-template-columns:1fr}}
+.sp-li{font-size:14.5px;line-height:1.6;padding-top:6px}
+.now-list.one{grid-template-columns:1fr}
+.sp-when{display:inline-flex;align-items:center;gap:6px;margin-left:10px;padding:2px 10px;border-radius:999px;background:#fff4d8;border:1px solid var(--line-2);font-size:12.5px;color:var(--gold-d);font-weight:600;white-space:nowrap}
+.sp-when .ico{width:14px;height:14px}
+.flow-wrap.web{max-width:760px;margin:0 auto;background:#fff;border:1px solid #e3d3a5;border-radius:8px;padding:10px}
+.sp-kg{font-family:var(--f-head);font-weight:700;font-size:16px;color:#0d1d47;margin:14px 0 8px;padding-left:12px;border-left:4px solid #d4a73c}
+.sp-kg:first-of-type{margin-top:0}
+.sp-kt td{vertical-align:middle}
+.sp-kt td.nowrap{white-space:nowrap}
+.sp-no{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:50%;background:#f3e8cc;color:#6e4f17;font-size:12px;margin-right:8px}
+.sp-v{display:inline-block;min-width:54px;padding:3px 10px;border-radius:10px;font-weight:700;background:#f4eedd;color:#3a4572;line-height:1.35}
+.sp-v.pass{background:#dff5ea;color:#16784f}.sp-v.fail{background:#ffe3e1;color:#b3261e}.sp-v.none{background:transparent;color:#8e97b8;font-weight:400}
+.sp-cnt{margin-left:auto;font-family:var(--f-deco);font-size:13px;color:var(--gold-l);background:linear-gradient(180deg,#183273,#0c1b46);border-radius:999px;padding:2px 10px}
+.sp-tl{display:grid;gap:18px;margin-bottom:22px;position:relative}
+.sp-yr{display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:start}
+.sp-yb{position:sticky;top:84px;text-align:center;border-radius:16px;padding:10px 6px;color:#1a1405;font-family:var(--f-deco);font-weight:700;font-size:24px;line-height:1.1;
+  background:radial-gradient(circle at 30% 25%,#fff3c8,#d9ad48 60%,#a97c27);box-shadow:0 0 0 3px var(--navy2),0 0 0 5px rgba(201,152,47,.6)}
+.sp-yb small{display:block;font-size:10px;letter-spacing:.3em}
+.sp-yb i{display:block;font-style:normal;font-family:var(--f-th);font-size:12px;font-weight:600;margin-top:4px}
+.sp-items{display:grid;gap:8px}
+.sp-yh{font-size:13px;color:var(--muted)}
+.sp-aw{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border-radius:12px;background:#fffefa;border:1px solid var(--line-2);font-size:14.5px;line-height:1.55}
+.aw{flex:none;font-size:12px;font-weight:700;padding:2px 10px;border-radius:999px;white-space:nowrap;margin-top:2px}
+.aw.a1{background:linear-gradient(180deg,#fbe8ad,#d9ad48);color:#1a1405}.aw.a2{background:#e3eafa;color:#183273}.aw.a3{background:#dff5ea;color:#16784f}.aw.a4{background:#f3e8cc;color:#6e4f17}
+@media(max-width:560px){.sp-yr{grid-template-columns:1fr}.sp-yb{position:static;display:flex;gap:8px;align-items:baseline;justify-content:center;font-size:20px}.sp-yb small,.sp-yb i{display:inline}}
+.sp-pick{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))}
+.sp-pickb{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;border:1px solid #d8bc76;background:#fffaf0;text-decoration:none;color:var(--ink);font-size:14.5px;font-weight:600;transition:background .2s,border-color .2s}
+.sp-pickb i{font-style:normal;font-family:var(--f-deco);font-size:12px;color:var(--gold-d);min-width:20px}
+.sp-pickb .ico{width:19px;height:19px;color:var(--gold-d)}
+.sp-pickb:hover{background:#fff1cc;border-color:var(--gold)}
+.sp-pickb.on{background:linear-gradient(180deg,#1d3a82,#0c1b46);color:#fff2c6;border-color:#0c1b46}
+.sp-pickb.on i,.sp-pickb.on .ico{color:var(--gold-l)}
+#spEd{scroll-margin-top:80px}
+@media(max-width:620px){
+  .sp-kt thead{display:none}
+  .sp-kt,.sp-kt tbody{display:block;width:100%}
+  .sp-kt tr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 4px;padding:10px 8px;border-top:1px solid #eadfbf}
+  .sp-kt td{display:block;border:0!important;padding:0;background:none!important;text-align:center}
+  .sp-kt td:first-child{grid-column:1/-1;text-align:left;font-size:14.5px;line-height:1.5}
+  .sp-kt td.c::before{content:attr(data-l);display:block;font-size:11px;color:#6b7394;margin-bottom:2px}
+  .sp-kt td.nowrap{white-space:normal}
+  .sp-v{min-width:0;padding:3px 6px}
+}
+
 /* =====================================================================
    พิมพ์ PDF
    ===================================================================== */
@@ -965,6 +1034,60 @@ table.t tr.sum td{background:#f3e8cc!important}
   #printRoot .role.r-main{background:#14204a;color:#fff}
   .orn-strokes path{animation:none!important;stroke-dasharray:none!important}
 }
+
+/* ---------- คลัง WI: ตู้หนังสือไม้สัก ขอบทอง (ลายไม้และชั้นจากหน้า wi.html เดิม) ---------- */
+.wi-room{position:relative;border-radius:18px;padding:18px 18px 6px;margin:4px 4px 8px;
+  background:
+    repeating-linear-gradient(173deg,transparent 0 9px,rgba(100,55,10,.07) 9px 10px,transparent 10px 19px,rgba(80,40,8,.04) 19px 20px),
+    repeating-linear-gradient(167deg,transparent 0 22px,rgba(140,80,20,.05) 22px 23px),
+    linear-gradient(180deg,#d9a055 0%,#c4873a 25%,#b87428 50%,#c4873a 75%,#d9a055 100%);
+  box-shadow:0 0 0 1px #8a5a1c,0 0 0 4px rgba(214,168,72,.85),0 0 0 5px #8a5a1c,0 14px 32px rgba(60,30,5,.3),inset 0 2px 0 rgba(255,220,120,.35),inset 0 -6px 15px rgba(0,0,0,.18)}
+.wi-room::before{content:'';position:absolute;top:0;left:0;right:0;height:5px;border-radius:18px 18px 0 0;background:linear-gradient(to right,transparent,rgba(255,235,150,.45),transparent);pointer-events:none}
+.wi-unit+.wi-unit .wi-label{padding-top:12px}
+.wi-label{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:0 2px}
+.wi-label .no{font-family:var(--f-deco);font-size:12px;font-weight:700;color:#fff2c6;background:linear-gradient(180deg,#1d3a82,#0c1b46);border:1px solid #ecc96f;border-radius:999px;padding:1px 9px;line-height:1.6}
+.wi-label h4{margin:0;font-family:var(--f-head);font-size:17px;color:#3a2205;text-shadow:0 1px 0 rgba(255,255,255,.3)}
+.wi-label .cnt{font-size:12.5px;color:#6b4413;background:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.55);border-radius:999px;padding:1px 10px}
+.wi-label .go{margin-left:auto;font-size:13px;font-weight:600;color:#3a2205;text-decoration:none;background:rgba(255,248,225,.75);border:1px solid rgba(110,79,23,.35);padding:3px 12px;border-radius:999px}
+.wi-label .go:hover{background:#fff7df}
+.wi-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(124px,1fr));gap:16px 12px;align-items:end;padding:16px 4px 0}
+@media (max-width:520px){.wi-row{grid-template-columns:repeat(2,1fr);gap:14px 10px}.wi-room{padding:14px 12px 4px}}
+.wi-plank{height:20px;margin:12px -8px 4px;border-radius:4px;background:linear-gradient(180deg,#e8a020 0%,#c8860a 20%,#a06808 50%,#c8860a 80%,#e8a020 100%);box-shadow:0 8px 18px rgba(0,0,0,.45),inset 0 2px 0 rgba(255,220,100,.4),inset 0 -2px 0 rgba(0,0,0,.3)}
+.wi-bk{display:flex;flex-direction:column;align-items:center;min-width:0;perspective:800px}
+.wi-3d{display:block;width:100%;max-width:134px;height:180px;position:relative;transform-style:preserve-3d;transition:transform .4s var(--ease);border:0;padding:0;margin:0;background:none;cursor:pointer;text-decoration:none;color:#fff;font:inherit;-webkit-tap-highlight-color:transparent}
+.wi-bk:hover .wi-3d,.wi-3d:focus-visible{transform:rotateY(-26deg) translateX(6px) translateY(-8px)}
+.wi-3d:focus-visible{outline:none}.wi-3d:focus-visible .wi-cover{box-shadow:0 0 0 3px #fff2c6,3px 7px 12px rgba(0,0,0,.42)}
+.wi-cover{position:absolute;inset:0;border-radius:2px 10px 10px 2px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:12px 10px 24px 17px;text-align:center;font-size:13.5px;font-weight:600;line-height:1.38;overflow:hidden;transform:translateZ(9px);box-shadow:3px 7px 12px rgba(0,0,0,.42),inset 0 0 0 1px rgba(236,201,111,.3)}
+.wi-cover::before{content:'';position:absolute;top:0;left:0;width:14px;height:100%;background:linear-gradient(to right,rgba(0,0,0,.42),rgba(0,0,0,.1),transparent);pointer-events:none}
+.wi-cover::after{content:'';position:absolute;top:4px;right:-7px;width:8px;height:calc(100% - 8px);background:repeating-linear-gradient(180deg,#f0e6d0 0,#f0e6d0 1px,#ddd0b0 1px,#ddd0b0 2px);border-radius:0 3px 3px 0;pointer-events:none}
+.wi-cover .t{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:break-word;word-break:normal;line-break:auto;text-shadow:0 1px 3px rgba(0,0,0,.25)}
+.wi-cover .ty{position:absolute;left:17px;right:10px;bottom:6px;padding-top:3px;border-top:1px solid rgba(236,201,111,.45);font-family:var(--f-deco);font-size:10px;letter-spacing:.14em;color:#ecc96f}
+.wi-doc{width:22px;height:22px;flex:none;color:#ecc96f;opacity:.55}
+.wi-spine{position:absolute;top:0;left:0;width:14px;height:100%;transform-origin:left center;transform:rotateY(90deg) translateX(7px);border-radius:2px 0 0 2px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.wi-spine span{writing-mode:vertical-rl;transform:rotate(180deg);color:rgba(255,255,255,.85);font-size:9px;font-weight:700;letter-spacing:.04em;white-space:nowrap}
+.wi-meta{display:flex;gap:5px;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:9px;min-height:28px}
+.wi-dn{font-family:var(--f-deco);font-size:11px;font-weight:700;line-height:1.5;color:#6e4f17;background:#fff7df;border:1px solid #c9982f;border-radius:999px;padding:1px 7px}
+.wi-dn.none{color:#8e97b8;border-color:#c8ccd8}
+.wi-ed{width:30px;height:30px;border-radius:50%;border:1px solid #c9982f;background:#fffaf0;color:#1c3a85;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.22);padding:0}
+.wi-ed .ico{width:14px;height:14px}.wi-ed:hover{background:#fff1cc}
+.wi-note{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:14px 16px;margin-bottom:12px;border-radius:12px;background:#fffaf0;border:1px dashed #d8bc76;color:var(--ink-2)}
+.wi-note.bad{border-color:#e3a39a;background:#fff4f2;color:#8a2a1f}
+.wi-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:-6px 0 18px}
+.wi-bar .hint{margin:0;flex:1 1 320px}
+.wi-opts{display:flex;flex-direction:column;gap:6px}
+.wi-opt{display:flex;align-items:center;gap:10px;width:100%;padding:10px 12px;border:1px solid #e6d2a0;border-radius:10px;background:#fffdf7;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.wi-opt:hover{border-color:var(--gold)}
+.wi-opt input{width:18px;height:18px;flex:none;accent-color:#1c3a85}
+.wi-opt .tt{flex:1;min-width:0;line-height:1.4}
+.wi-ty{flex:none;font-size:11px;font-weight:700;letter-spacing:.04em;color:#fff;border-radius:6px;padding:2px 7px}
+.wi-od{flex:none;font-family:var(--f-deco);font-size:11px;color:var(--gold-d)}
+.wi-add .st{flex:none;font-size:13px;font-weight:600;color:#1c3a85;border:1px solid #1c3a85;border-radius:999px;padding:2px 11px}
+.wi-add.done .st{color:#1f8a5b;border-color:#1f8a5b;background:#eaf7f0}
+.wi-add:disabled{opacity:.55;cursor:not-allowed}
+.wi-grp{margin:12px 0 6px;font-size:14px;font-weight:700;color:var(--gold-d)}
+.pt td.url{word-break:break-all;font-size:.85em}
+@media (hover:none){.wi-bk:hover .wi-3d{transform:none}}
+@media (prefers-reduced-motion:reduce){.wi-3d{transition:none}}
 
 </style>
 </head>
@@ -1553,10 +1676,10 @@ function toast(msg,bad){ const box=$('#toasts'); if(!box) return; const t=docume
   setTimeout(()=>{ t.classList.add('out'); setTimeout(()=>t.remove(),360); },2400); }
 /* ===================== ข้อมูลและการบันทึก ===================== *//* ===================== ข้อมูลและการบันทึก ===================== */
 const LSK='hdsr_data_v1';
-let S={chapters:{},kpiMeta:{},kpi:{},sp:{}}, UPD={};
-function getKey(k){ if(k==='chapters') return S.chapters; if(k==='kpiMeta') return S.kpiMeta; if(k.startsWith('kpi:')) return S.kpi[k.slice(4)]||{}; if(k.startsWith('sp:')) return S.sp[k.slice(3)]||{}; return {}; }
-function setKey(k,v){ if(!v||typeof v!=='object') v={}; if(k==='chapters') S.chapters=v; else if(k==='kpiMeta') S.kpiMeta=v; else if(k.startsWith('kpi:')) S.kpi[k.slice(4)]=v; else if(k.startsWith('sp:')) S.sp[k.slice(3)]=v; }
-const allKeys=()=>['chapters','kpiMeta',...Object.keys(S.kpi).map(y=>'kpi:'+y),...Object.keys(S.sp).map(y=>'sp:'+y)];
+let S={chapters:{},kpiMeta:{},kpi:{},sp:{},wiMap:{}}, UPD={};
+function getKey(k){ if(k==='chapters') return S.chapters; if(k==='kpiMeta') return S.kpiMeta; if(k==='wiMap') return S.wiMap; if(k.startsWith('kpi:')) return S.kpi[k.slice(4)]||{}; if(k.startsWith('sp:')) return S.sp[k.slice(3)]||{}; return {}; }
+function setKey(k,v){ if(!v||typeof v!=='object') v={}; if(k==='chapters') S.chapters=v; else if(k==='kpiMeta') S.kpiMeta=v; else if(k==='wiMap') S.wiMap=v; else if(k.startsWith('kpi:')) S.kpi[k.slice(4)]=v; else if(k.startsWith('sp:')) S.sp[k.slice(3)]=v; }
+const allKeys=()=>['chapters','kpiMeta','wiMap',...Object.keys(S.kpi).map(y=>'kpi:'+y),...Object.keys(S.sp).map(y=>'sp:'+y)];
 function loadLocal(){ try{ const o=JSON.parse(localStorage.getItem(LSK)||'{}'); Object.entries(o.data||{}).forEach(([k,v])=>setKey(k,v)); UPD=o.upd||{}; }catch(e){} }
 function saveLocal(){ const data={}; allKeys().forEach(k=>data[k]=getKey(k)); try{ localStorage.setItem(LSK,JSON.stringify({data,upd:UPD})); }catch(e){ toast('พื้นที่เก็บข้อมูลในเครื่องเต็ม'); } }
 function touch(k){ UPD[k]=Date.now(); saveLocal(); queue(k); }
@@ -1758,17 +1881,19 @@ Object.assign(I,{
 const EXT_DEF={
   kpi:'https://docs.google.com/spreadsheets/d/15LpL6VbGE_akZji9GGM-cfNt_M5q4adpN5J3IZGQg3w/gviz/tq?tqx=out:csv&sheet=KPI',
   risk:'https://script.google.com/macros/s/AKfycbz17zrUZt3o67i8SLU59e9PI3FyGz-cF6ulQRsYE9Df0dKc6_n-bBOtVemC4CgS0qsi/exec',
-  ro:'https://script.google.com/macros/s/AKfycbw6SFIkKLSar147bqNZ0LFcu_7RnJBTTtvL9SZoCYjS1cMMAkvhCAiR2jeujwKz7J1c/exec'
+  ro:'https://script.google.com/macros/s/AKfycbw6SFIkKLSar147bqNZ0LFcu_7RnJBTTtvL9SZoCYjS1cMMAkvhCAiR2jeujwKz7J1c/exec',
+  wi:'https://script.google.com/macros/s/AKfycbygfy7yad290Ox_Kdat3HqLPZm_2HhsiSwsFPl7SEZm6M3UXz604LT1hK9LvYMkhWuDYw/exec'
 };
 const EXT_PAGES={
   prod:'https://eyebidi-aom.github.io/dialysis-productivity-backup/',
   kpi:'https://aombumras.github.io/hemodialysis/kpi.html',
   risk:'https://aombumras.github.io/hemodialysis/risk.html',
-  ro:'https://aombumras.github.io/hemodialysis/ro.html'
+  ro:'https://aombumras.github.io/hemodialysis/ro.html',
+  wi:'https://aombumras.github.io/hemodialysis/wi.html'
 };
 const EXT=(()=>{
   const LS='hdsr_ext_v1', LSU='hdsr_ext_src';
-  let D={kpiRows:[],risk:null,reg:null,ro:[],t:{},err:{}};
+  let D={kpiRows:[],risk:null,reg:null,ro:[],wi:[],t:{},err:{}};
   let IDX={};                 // ปีงบ -> เดือน -> แถว
   const urls=()=>{ let o={}; try{ o=JSON.parse(localStorage.getItem(LSU)||'{}'); }catch(e){} return Object.assign({},EXT_DEF,o); };
   const TH_M={'มกราคม':1,'กุมภาพันธ์':2,'มีนาคม':3,'เมษายน':4,'พฤษภาคม':5,'มิถุนายน':6,'กรกฎาคม':7,'สิงหาคม':8,'กันยายน':9,'ตุลาคม':10,'พฤศจิกายน':11,'ธันวาคม':12,
@@ -1790,8 +1915,8 @@ const EXT=(()=>{
   function save(){ try{ localStorage.setItem(LS,JSON.stringify(D)); }catch(e){} }
   function load(){ try{ const o=JSON.parse(localStorage.getItem(LS)||'null'); if(o) D=Object.assign(D,o); }catch(e){} index(); }
   function changed(){ save(); setLine(); const ae=document.activeElement, typing=ae&&ae.closest&&ae.closest('#app')&&/INPUT|TEXTAREA|SELECT/.test(ae.tagName);
-    if(!typing&&window.appRender&&['home','d','kpi','sp'].includes((window.CUR||{}).v)) window.appRender(true); }
-  function setLine(){ const t=$('#extText'), d=$('#extDot'); if(!t) return; const ok=['kpi','risk','ro'].filter(k=>D.t[k]&&!D.err[k]).length, bad=Object.values(D.err).filter(Boolean).length;
+    if(!typing&&window.appRender&&['home','d','kpi','sp','wi','ch'].includes((window.CUR||{}).v)) window.appRender(true); }
+  function setLine(){ const t=$('#extText'), d=$('#extDot'); if(!t) return; const ok=['kpi','risk','ro','wi'].filter(k=>D.t[k]&&!D.err[k]).length, bad=Object.values(D.err).filter(Boolean).length;
     d.className='dot '+(D.busy?'busy':bad?'bad':ok?'ok':''); const last=Math.max(0,...Object.values(D.t).map(Number).filter(Boolean));
     t.textContent=D.busy?'กำลังดึงข้อมูล…':bad?`ดึงไม่สำเร็จ ${bad} ระบบ`:last?'อัปเดต '+new Date(last).toLocaleTimeString('th-TH',{hour:'2-digit',minute:'2-digit'})+' น.':'ยังไม่ได้ดึงข้อมูล'; }
   async function getJSON(u){ const r=await fetch(u+(u.includes('?')?'&':'?')+'t='+Date.now(),{cache:'no-store',redirect:'follow'}); const tx=await r.text(); return JSON.parse(tx); }
@@ -1815,8 +1940,17 @@ const EXT=(()=>{
       return {t:dt.getTime(),cond:n(pick(r,k=>k.includes('cond')&&k.includes('ro')&&!k.includes('raw'))),rec:n(pick(r,k=>k.includes('recovery'))),rej:n(pick(r,k=>k.includes('rejection'))),
         orp:n(pick(r,k=>k==='orp')),cl:String(pick(r,k=>k.includes('carbon 2 chlorine'))||''),by:String(pick(r,k=>k.includes('ชื่อ-สกุล'))||'')}; }).filter(Boolean).sort((a,b)=>a.t-b.t);
     const keep=rows.filter(r=>r.t>Date.now()-400*864e5); const ch=JSON.stringify(keep)!==JSON.stringify(D.ro); D.ro=keep; return ch; }
+  /* คลังแนวปฏิบัติ (WI / SOP / CNPG) ของหน้า wi.html: ส่งแบบ POST ?action=getWI เหมือนหน้าเดิม ลองซ้ำได้ 3 ครั้ง */
+  async function pullWi(){ const u=urls().wi; let last;
+    for(let n=1;n<=3;n++){ try{ const r=await fetch(u+'?action=getWI',{method:'POST',body:'{}',headers:{'Content-Type':'text/plain;charset=utf-8'},cache:'no-store',redirect:'follow'});
+        const tx=await r.text(); let v; try{ v=JSON.parse(tx); }catch(e){ throw new Error(/^\s*</.test(tx)?'ระบบ Google ตอบกลับไม่ใช่ข้อมูล':tx.slice(0,80)); }
+        if(v&&v.error) throw new Error(v.error); const arr=Array.isArray(v)?v:(v&&(v.data||v.rows))||[];
+        const list=arr.map(x=>({type:String(x.type||'').trim(),title:String(x.title||'').replace(/\s+/g,' ').trim(),link:String(x.link||'').trim()})).filter(x=>x.title);
+        const ch=JSON.stringify(list)!==JSON.stringify(D.wi); D.wi=list; return ch; }
+      catch(e){ last=e; if(n<3) await new Promise(r=>setTimeout(r,700*n)); } }
+    throw last; }
   async function refresh(){ D.busy=true; setLine(); let ch=false;
-    await Promise.all([['kpi',pullKpi],['risk',pullRisk],['ro',pullRo]].map(async([k,f])=>{ try{ if(await f()) ch=true; D.t[k]=Date.now(); D.err[k]=''; }catch(e){ D.err[k]=String(e.message||e); } }));
+    await Promise.all([['kpi',pullKpi],['risk',pullRisk],['ro',pullRo],['wi',pullWi]].map(async([k,f])=>{ try{ if(await f()) ch=true; D.t[k]=Date.now(); D.err[k]=''; }catch(e){ D.err[k]=String(e.message||e); } }));
     D.busy=false; if(ch) changed(); else { save(); setLine(); } }
   function init(){ load(); setLine(); refresh(); }
 
@@ -1873,10 +2007,158 @@ const EXT=(()=>{
     <div class="field"><label for="exKpi">แผ่นงาน KPI ของระบบภาระงานไตเทียม (ลิงก์ CSV)</label><textarea class="inp url-box" id="exKpi" rows="2">${esc(u.kpi)}</textarea></div>
     <div class="field"><label for="exRisk">Apps Script ของ Risk Profile และทะเบียนความเสี่ยง</label><textarea class="inp url-box" id="exRisk" rows="2">${esc(u.risk)}</textarea></div>
     <div class="field"><label for="exRo">Apps Script ของระบบติดตามน้ำ RO</label><textarea class="inp url-box" id="exRo" rows="2">${esc(u.ro)}</textarea></div>
-    <p class="hint">${['kpi','risk','ro'].map(k=>`${({kpi:'ภาระงาน',risk:'ความเสี่ยง',ro:'น้ำ RO'})[k]}: ${D.err[k]?'ดึงไม่สำเร็จ':D.t[k]?'ดึงสำเร็จ':'ยังไม่ได้ดึง'}`).join(' · ')}</p>
+    <div class="field"><label for="exWi">Apps Script ของคลังแนวปฏิบัติ WI · SOP · CNPG (หน้า wi.html)</label><textarea class="inp url-box" id="exWi" rows="2">${esc(u.wi)}</textarea></div>
+    <p class="hint">${['kpi','risk','ro','wi'].map(k=>`${({kpi:'ภาระงาน',risk:'ความเสี่ยง',ro:'น้ำ RO',wi:'คลัง WI'})[k]}: ${D.err[k]?'ดึงไม่สำเร็จ':D.t[k]?'ดึงสำเร็จ':'ยังไม่ได้ดึง'}`).join(' · ')}</p>
     <div class="btn-row"><button class="btn btn-ghost" data-act="ext-default">ค่าเริ่มต้น</button><button class="btn btn-gold" data-act="ext-save">${icon('sync')}บันทึกและดึงข้อมูล</button></div></section>`; }
   function setUrls(o){ const d={}; Object.keys(EXT_DEF).forEach(k=>{ if(o[k]&&o[k]!==EXT_DEF[k]) d[k]=o[k]; }); localStorage.setItem(LSU,JSON.stringify(d)); }
-  return {init,refresh,kpiRow,col,prodHTML,riskHTML,roHTML,settingsHTML,setUrls,data:()=>D};
+  return {init,refresh,kpiRow,col,prodHTML,riskHTML,roHTML,settingsHTML,setUrls,data:()=>D,wi:()=>D.wi||[],stamp};
+})();
+
+/* =====================================================================
+   คลังแนวปฏิบัติ WI · SOP · CNPG
+   - ดึงรายการจากคลังต้นฉบับ (หน้า wi.html) ผ่าน EXT แบบอ่านอย่างเดียว
+   - จัดเข้ามิติอัตโนมัติจากชื่อเรื่อง และย้ายหรือเพิ่มมิติเองได้ (เก็บใน S.wiMap)
+   - ตู้หนังสือไม้ แยกชั้นตามมิติ · ชั้นของแต่ละมิติในหน้ามิติ · เลือกไปแนบเป็นหลักฐานของบทได้
+   ===================================================================== */
+Object.assign(I,{
+  book:'<path d="M4.5 5.2A2.2 2.2 0 0 1 6.7 3h12.8v15.2H6.7a2.2 2.2 0 0 0-2.2 2.2z"/><path d="M4.5 20.4A2.2 2.2 0 0 0 6.7 21h12.8v-2.8"/><path d="M9 7.5h6.5M9 10.7h4.5"/>'
+});
+const WI=(()=>{
+  const key=t=>String(t||'').replace(/\s+/g,' ').trim().toLowerCase();
+  /* จัดมิติจากชื่อเรื่อง: ตรวจตามลำดับ เจอข้อแรกใช้ข้อนั้น ไม่เจอเลยจัดเป็นการดูแลผู้ป่วย */
+  const RULES=[
+    ['staff', t=>/บุคลากร|เจ้าหน้าที่|พนักงาน/.test(t)&&/สัมผัส|อุบัติเหตุ|เข็ม|ของมีคม|บาดเจ็บ/.test(t)],
+    ['env',   t=>/น้ำ\s*ro|ระบบน้ำ|คุณภาพน้ำ|น้ำบริสุทธิ์|\bro\b|ขยะ|มูลฝอย|สิ่งแวดล้อม|ไฟฟ้า|อัคคีภัย|ไฟไหม้|บำรุงรักษา|ความพร้อมใช้|สอบเทียบ|เครื่องมือ|อุปกรณ์การแพทย์|endotoxin|เอ็นโดทอกซิน|สารเคมี|น้ำยาฆ่าเชื้อ/.test(t)
+                 ||/(ล้าง|อบ|ฆ่าเชื้อ|ใช้ซ้ำ|reuse|reprocess).*(dialyzer|ตัวกรอง|ไดอะไลเซอร์)|(dialyzer|ตัวกรอง|ไดอะไลเซอร์).*(ล้าง|ฆ่าเชื้อ|ใช้ซ้ำ|reuse|reprocess)/.test(t)],
+    ['ic',    t=>/ติดเชื้อ|แพร่กระจายเชื้อ|hiv|covid|โควิด|mpox|ฝีดาษ|ไวรัส|ตับอักเสบ|hepatitis|hbv|hcv|วัณโรค|\btb\b|isolation|แยกผู้ป่วย|ล้างมือ|ปราศจากเชื้อ|aseptic|สายสวน|catheter|\bdlc\b|crbsi|clabsi|\bppe\b|อุปกรณ์ป้องกันร่างกาย|\bic\b|\bipc\b/.test(t)],
+    ['care',  t=>/ยาความเสี่ยงสูง|high.?alert|บริหารยา|การให้ยา|ระบบยา|medication|ความคลาดเคลื่อนทางยา/.test(t)],
+    ['safety',t=>/พลัดตก|หกล้ม|\bfall\b|ภาวะแทรกซ้อน|ระบุตัว|ให้เลือด|ส่วนประกอบของเลือด|\bcpr\b|ช่วยฟื้นคืนชีพ|ฉุกเฉิน|ความเสี่ยง|อุบัติการณ์|hypotension|ความดันโลหิตต่ำ|แพ้ยา|ส่งต่อ|refer|ทรุดลง|mews|early warning/.test(t)],
+    ['mgmt',  t=>/นโยบาย|แผนปฏิบัติ|บริหาร|ตัวชี้วัด|\bkpi\b|พัฒนาคุณภาพ|ประชุม|งบประมาณ|จัดซื้อ|พัสดุ|อัตรากำลัง|ตารางเวร|เวชระเบียน|ค่าใช้จ่าย|เรียกเก็บ/.test(t)],
+    ['staff', t=>/บุคลากร|ปฐมนิเทศ|สมรรถนะ|อบรม|นิเทศ|พนักงาน|เจ้าหน้าที่ใหม่/.test(t)]
+  ];
+  const auto=it=>{ const t=key(it.title); const r=RULES.find(x=>x[1](t)); return r?r[0]:'care'; };
+  const ordered=a=>DIMS.map(d=>d.id).filter(id=>a.includes(id));
+  const isSet=it=>Object.prototype.hasOwnProperty.call(S.wiMap||{},key(it.title));
+  function dimsOf(it){ const m=(S.wiMap||{})[key(it.title)]; return Array.isArray(m)?ordered(m):[auto(it)]; }
+  function setDims(it,arr){ S.wiMap=S.wiMap||{}; const a=ordered(arr), k=key(it.title);
+    if(a.length===1&&a[0]===auto(it)) delete S.wiMap[k]; else S.wiMap[k]=a; }
+  const list=()=>EXT.wi();
+  const forDim=id=>list().map((it,i)=>({it,i})).filter(x=>dimsOf(x.it).includes(id));
+
+  /* ---------- หน้าตาเล่มหนังสือ ---------- */
+  const TYPE_COL={WI:['#25468f','#0b1b47'],SOP:['#137257','#052a1f'],CNPG:['#93273a','#3b0a13']};
+  const PAL=[['#8f5d1d','#3a2408'],['#5d2d8a','#210c3b'],['#0f6c7b','#04272d'],['#7a3b14','#2c1406']];
+  function colorOf(type){ const t=String(type||'').trim().toUpperCase(); if(TYPE_COL[t]) return TYPE_COL[t];
+    let h=0; for(const ch of t||'อื่นๆ') h=(h*31+ch.charCodeAt(0))>>>0; return PAL[h%PAL.length]; }
+  const typeOf=it=>it.type||'อื่นๆ';
+  const DOC='<svg class="wi-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3.5C7 2.7 7.7 2 8.5 2H14l5 5v13.5a1.5 1.5 0 0 1-1.5 1.5h-10A1.5 1.5 0 0 1 6 20.5v-17Z"/><path d="M14 2v5h5"/><path d="M9 13h6M9 16.5h6M9 9.5h2"/></svg>';
+  function bookHTML(it,i,opt={}){ const c=colorOf(it.type), ty=esc(typeOf(it)), ds=dimsOf(it);
+    const inner=`<span class="wi-spine" style="background:${c[1]}"><span>${ty}</span></span><span class="wi-cover" style="background:linear-gradient(150deg,${c[0]},${c[1]})">${DOC}<span class="t">${esc(it.title)}</span><span class="ty">${ty}</span></span>`;
+    const face=it.link?`<a class="wi-3d" href="${esc(safeUrl(it.link))}" target="_blank" rel="noopener" title="เปิดเอกสาร: ${esc(it.title)}">${inner}</a>`
+      :`<button type="button" class="wi-3d" data-act="wi-nolink" title="${esc(it.title)}">${inner}</button>`;
+    const badges=ds.length?ds.map(id=>{ const d=dimById(id); return `<span class="wi-dn" title="มิติ${esc(d.name)}">${pad2(dimNo(d))}</span>`; }).join(''):'<span class="wi-dn none" title="ยังไม่ได้จัดมิติ">–</span>';
+    return `<div class="wi-bk">${face}<div class="wi-meta">${opt.noBadge?'':badges}<button type="button" class="wi-ed" data-act="wi-assign" data-k="${i}" title="กำหนดมิติของเรื่องนี้" aria-label="กำหนดมิติของ ${esc(it.title)}">${icon('edit')}</button></div></div>`; }
+  function shelfHTML(label,items,opt={}){
+    return `<div class="wi-unit"><div class="wi-label">${label}<span class="cnt">${items.length} เรื่อง</span>${opt.go?`<a class="go" href="${opt.go}">หน้ามิติ ›</a>`:''}</div>
+      <div class="wi-row">${items.map(x=>bookHTML(x.it,x.i,opt)).join('')}</div><div class="wi-plank"></div></div>`; }
+  const roomHTML=inner=>`<div class="wi-room">${inner}</div>`;
+  const dimLabel=d=>`<span class="no">${pad2(dimNo(d))}</span><h4>${d.shortH}</h4>`;
+
+  /* ---------- สถานะการดึงข้อมูล ---------- */
+  function stateNote(){ const D=EXT.data();
+    if(D.err&&D.err.wi) return `<div class="wi-note bad">${icon('alert')}ดึงข้อมูลจากคลังต้นฉบับไม่สำเร็จ ${list().length?'แสดงรายการที่เก็บไว้ล่าสุด':''}<button class="btn btn-sm btn-line" data-act="wi-sync">${icon('sync')}ลองอีกครั้ง</button></div>`;
+    if(!(D.t&&D.t.wi)) return `<div class="wi-note">${icon('sync')}กำลังดึงรายการจากคลังต้นฉบับ…</div>`;
+    return ''; }
+
+  /* ---------- หน้าคลัง WI ---------- */
+  const F={type:'',q:''};
+  function filtered(){ const q=F.q.trim().toLowerCase();
+    return list().map((it,i)=>({it,i})).filter(x=>(!F.type||typeOf(x.it)===F.type)&&(!q||x.it.title.toLowerCase().includes(q))); }
+  function libRoom(){ const L=list(); if(!L.length) return stateNote()||`<div class="wi-note">ยังไม่มีเอกสารในคลังต้นฉบับ</div>`;
+    const xs=filtered(); if(!xs.length) return `<div class="wi-note">ไม่พบเอกสารที่ตรงกับคำค้น</div>`;
+    let h=''; DIMS.forEach(d=>{ const g=xs.filter(x=>dimsOf(x.it).includes(d.id));
+      if(g.length) h+=shelfHTML(dimLabel(d),g,{go:'#/d/'+d.id}); });
+    const none=xs.filter(x=>!dimsOf(x.it).length); if(none.length) h+=shelfHTML('<span class="no">–</span><h4>ยังไม่ได้จัดมิติ</h4>',none);
+    return roomHTML(h); }
+  function view(){ const L=list(), types=[...new Set(L.map(typeOf))];
+    const cnt=t=>L.filter(x=>typeOf(x)===t).length, used=DIMS.filter(d=>forDim(d.id).length).length;
+    let h=pageHead('WORK INSTRUCTIONS LIBRARY','คลังแนวปฏิบัติหน่วยไตเทียม','WI · SOP · CNPG จัดเรียงตามมิติงาน แตะที่เล่มเพื่อเปิดเอกสารฉบับจริง');
+    h+=`<section class="stats">${statBox('book',L.length,'เอกสารทั้งหมด','Documents',1)}${statBox('plans',cnt('WI'),'WI วิธีปฏิบัติงาน','Work instructions',2)}${statBox('shield',cnt('SOP')+cnt('CNPG'),'SOP และ CNPG','Procedures & CNPG',3)}${statBox('target',used,'มิติที่มีแนวปฏิบัติ','Of 6 dimensions',4)}</section>`;
+    h+=`<div class="toolbar reveal"><div class="chips" id="wiTypes">${[['','ทั้งหมด',L.length],...types.map(t=>[t,t,cnt(t)])].map(([v,l,n])=>`<button type="button" class="chip ${F.type===v?'on':''}" data-act="wi-type" data-t="${esc(v)}"><b>${n}</b>${esc(l)}</button>`).join('')}</div>
+      <label class="search">${icon('search')}<input id="wiQ" type="search" placeholder="ค้นหาชื่อเอกสาร…" value="${esc(F.q)}"></label></div>`;
+    h+=`<div class="wi-bar reveal"><p class="hint">ระบบจัดมิติให้อัตโนมัติจากชื่อเรื่อง แตะปุ่มดินสอใต้เล่มเพื่อย้ายหรือเพิ่มมิติ ส่วนการเพิ่ม แก้ไข หรือลบเอกสาร ทำที่คลังต้นฉบับ ${EXT.stamp('wi')}</p>
+      <div class="btn-row"><button class="btn btn-line" data-act="wi-sync">${icon('sync')}ดึงรายการล่าสุด</button><a class="btn btn-navy" href="${EXT_PAGES.wi}" target="_blank" rel="noopener">${icon('edit')}เพิ่ม/แก้ไขที่คลังต้นฉบับ</a></div></div>`;
+    h+=`<div id="wiRoom">${L.length?stateNote():''}${libRoom()}</div>`;
+    return h; }
+  function redraw(){ const el=$('#wiRoom'); if(el){ el.innerHTML=(list().length?stateNote():'')+libRoom(); hydrateIcons(el); }
+    $$('#wiTypes .chip').forEach(b=>b.classList.toggle('on',b.dataset.t===F.type)); }
+  const setType=t=>{ F.type=t||''; redraw(); };
+  const setQ=q=>{ F.q=q||''; redraw(); };
+
+  /* ---------- ชั้นของแต่ละมิติ (หน้ามิติ) ---------- */
+  function dimSection(d){ const xs=forDim(d.id);
+    let h='<div class="sec-gap"></div>'+secTitle('WORK INSTRUCTIONS','แนวปฏิบัติ WI · SOP ของมิตินี้',`${xs.length} เรื่อง`,'sec-w');
+    h+=`<div class="doc-actions reveal" style="justify-content:flex-start"><button class="btn btn-gold" data-act="wi-pick-dim" data-id="${d.id}">${icon('plus')}เลือก WI เข้ามิตินี้</button><a class="btn btn-navy" href="#/wi">${icon('book')}เปิดคลัง WI ทั้งหมด</a></div>`;
+    h+=xs.length?roomHTML(shelfHTML(`<span class="no">${pad2(dimNo(d))}</span><h4>ชั้นแนวปฏิบัติของมิตินี้</h4>`,xs,{noBadge:true}))
+      :`<div class="frame panel unfold">${corners()}${stateNote()||'<p class="hint" style="margin:0">ยังไม่มี WI ในมิตินี้ กด “เลือก WI เข้ามิตินี้” เพื่อนำเอกสารจากคลังมาวางบนชั้น</p>'}</div>`;
+    return h; }
+
+  /* ---------- หน้าต่างเลือก ---------- */
+  const optRow=(x,checked,extra='')=>`<label class="wi-opt" data-q="${esc(x.it.title.toLowerCase())}"><input type="checkbox" data-i="${x.i}" ${checked?'checked':''}><span class="wi-ty" style="background:${colorOf(x.it.type)[0]}">${esc(typeOf(x.it))}</span><span class="tt">${esc(x.it.title)}</span>${extra}</label>`;
+  const searchBox=id=>`<label class="search" style="margin-bottom:10px;flex:none">${icon('search')}<input id="${id}" type="search" placeholder="ค้นหาชื่อเอกสาร…"></label>`;
+  function bindSearch(w,id,sel){ const q=w.querySelector('#'+id); if(q) q.addEventListener('input',()=>{ const v=q.value.trim().toLowerCase(); w.querySelectorAll(sel).forEach(r=>r.style.display=!v||r.dataset.q.includes(v)?'':'none'); }); }
+  function noData(){ toast(EXT.data().err.wi?'ดึงรายการจากคลังต้นฉบับไม่สำเร็จ ลองกดดึงรายการล่าสุดอีกครั้ง':'กำลังดึงรายการจากคลังต้นฉบับ ลองอีกครั้งในอีกสักครู่'); }
+
+  function pickDim(id){ const d=dimById(id), L=list(); if(!d) return; if(!L.length){ noData(); return; }
+    const xs=L.map((it,i)=>({it,i})), mine=xs.filter(x=>dimsOf(x.it).includes(id)), rest=xs.filter(x=>!dimsOf(x.it).includes(id));
+    const other=x=>{ const ds=dimsOf(x.it); return ds.length?`<span class="wi-od">${ds.map(z=>pad2(dimNo(dimById(z)))).join(' ')}</span>`:''; };
+    const w=AP.openModal(`<div class="m-head"><div class="deco">WORK INSTRUCTIONS · ${pad2(dimNo(d))}</div><h3>เลือก WI เข้ามิติ${esc(d.short)}</h3></div>${divider(true)}
+      <div class="m-body">${searchBox('wiPq')}<p class="hint" style="margin:0 0 8px">ติ๊กเรื่องที่เกี่ยวข้องกับมิตินี้ หนึ่งเรื่องอยู่ได้หลายมิติ ตัวเลขด้านขวาคือมิติที่เรื่องนั้นอยู่ตอนนี้</p>
+        <div class="wi-opts">${mine.map(x=>optRow(x,true,other(x))).join('')}${rest.map(x=>optRow(x,false,other(x))).join('')}</div></div>
+      <div class="m-foot"><button class="btn btn-line" data-r="0">ยกเลิก</button><button class="btn btn-gold" data-r="1">${icon('save')}บันทึก</button></div>`,'sm');
+    bindSearch(w,'wiPq','.wi-opt');
+    w.addEventListener('click',e=>{ const b=e.target.closest('[data-r]'); if(!b) return;
+      if(b.dataset.r==='1'){ let n=0; w.querySelectorAll('input[data-i]').forEach(c=>{ const it=L[+c.dataset.i], cur=dimsOf(it), has=cur.includes(id);
+          if(c.checked!==has){ setDims(it,c.checked?[...cur,id]:cur.filter(z=>z!==id)); n++; } });
+        if(n){ touch('wiMap'); toast('บันทึกมิติของ WI แล้ว'); render(true); } }
+      AP.closeModal(w); }); }
+
+  function assign(i){ const L=list(), it=L[+i]; if(!it) return; const cur=dimsOf(it), a=auto(it);
+    const w=AP.openModal(`<div class="m-head"><div class="deco">${esc(typeOf(it))} · ASSIGN DIMENSION</div><h3>${esc(it.title)}</h3></div>${divider(true)}
+      <div class="m-body"><p class="hint" style="margin:0 0 8px">เลือกมิติที่ใช้เรื่องนี้ได้มากกว่าหนึ่งมิติ ระบบเสนอไว้ที่มิติ${esc(dimById(a).short)}</p>
+        <div class="wi-opts">${DIMS.map(d=>`<label class="wi-opt"><input type="checkbox" data-d="${d.id}" ${cur.includes(d.id)?'checked':''}><span class="wi-dn">${pad2(dimNo(d))}</span><span class="tt">${d.nameH}</span></label>`).join('')}</div>
+        ${it.link?`<a class="btn btn-line btn-sm" style="margin-top:10px" href="${esc(safeUrl(it.link))}" target="_blank" rel="noopener">${icon('link')}เปิดเอกสาร</a>`:'<p class="hint">เรื่องนี้ยังไม่มีลิงก์เอกสารในคลังต้นฉบับ</p>'}</div>
+      <div class="m-foot">${isSet(it)?'<button class="btn btn-ghost" data-r="auto">ใช้มิติที่ระบบเสนอ</button>':''}<button class="btn btn-line" data-r="0">ยกเลิก</button><button class="btn btn-gold" data-r="1">${icon('save')}บันทึก</button></div>`,'sm');
+    w.addEventListener('click',e=>{ const b=e.target.closest('[data-r]'); if(!b) return;
+      if(b.dataset.r==='1'){ setDims(it,[...w.querySelectorAll('input[data-d]:checked')].map(c=>c.dataset.d)); touch('wiMap'); toast('บันทึกมิติแล้ว'); render(true); }
+      else if(b.dataset.r==='auto'){ delete S.wiMap[key(it.title)]; touch('wiMap'); toast('ใช้มิติที่ระบบเสนอแล้ว'); render(true); }
+      AP.closeModal(w); }); }
+
+  /* เลือก WI ไปแนบเป็นหลักฐานของบท: เพิ่มชื่อเรื่องและลิงก์จริงลงในรายการหลักฐาน */
+  function pickCh(no){ const L=list(); if(!L.length){ noData(); return; } const d=dimOfCh(no), st=chS(no);
+    const has=it=>st.links.some(l=>(l.u||'').trim()&&safeUrl(l.u)===safeUrl(it.link));
+    const xs=L.map((it,i)=>({it,i})), mine=d?xs.filter(x=>dimsOf(x.it).includes(d.id)):[], rest=xs.filter(x=>!mine.includes(x));
+    const row=x=>`<button type="button" class="wi-opt wi-add ${has(x.it)?'done':''}" data-i="${x.i}" data-q="${esc(x.it.title.toLowerCase())}" ${x.it.link?'':'disabled'}><span class="wi-ty" style="background:${colorOf(x.it.type)[0]}">${esc(typeOf(x.it))}</span><span class="tt">${esc(x.it.title)}</span><span class="st">${x.it.link?(has(x.it)?'แนบแล้ว':'แนบ'):'ไม่มีลิงก์'}</span></button>`;
+    const w=AP.openModal(`<div class="m-head"><div class="deco">EVIDENCE · CHAPTER ${pad2(no)}</div><h3>เลือกจากคลัง WI</h3></div>${divider(true)}
+      <div class="m-body">${searchBox('wiCq')}<p class="hint" style="margin:0 0 8px">แตะเรื่องที่ต้องการ ระบบจะแนบชื่อเรื่องพร้อมลิงก์เอกสารจริงไว้ในหลักฐานของบทนี้</p>
+        ${mine.length?`<div class="wi-grp">มิติ${esc(d.short)}</div><div class="wi-opts">${mine.map(row).join('')}</div>`:''}
+        ${rest.length?`<div class="wi-grp">${mine.length?'มิติอื่น':'ทั้งหมด'}</div><div class="wi-opts">${rest.map(row).join('')}</div>`:''}</div>
+      <div class="m-foot"><button class="btn btn-gold" data-r="0">${icon('check')}เสร็จแล้ว</button></div>`,'sm');
+    bindSearch(w,'wiCq','.wi-opt');
+    w.addEventListener('click',e=>{ const b=e.target.closest('.wi-add');
+      if(b){ const it=L[+b.dataset.i]; if(!it||!it.link||has(it)) return;
+        const blank=st.links.findIndex(l=>!(l.t||'').trim()&&!(l.u||'').trim()), ln={t:`${typeOf(it)} ${it.title}`,u:it.link};
+        if(blank>=0) st.links[blank]=ln; else st.links.push(ln);
+        touch('chapters'); b.classList.add('done'); b.querySelector('.st').textContent='แนบแล้ว';
+        const lr=$('#linkRows'); if(lr){ lr.innerHTML=linkRows(st); hydrateIcons(lr); } refreshCh(); toast('แนบลิงก์แล้ว'); return; }
+      if(e.target.closest('[data-r]')) AP.closeModal(w); }); }
+
+  /* ---------- รายงานพิมพ์ ---------- */
+  function printRows(id){ const xs=forDim(id);
+    return xs.length?`<table class="pt"><thead><tr><th class="c">ที่</th><th class="c">ประเภท</th><th>ชื่อเอกสาร</th><th>ลิงก์เอกสาร</th></tr></thead><tbody>${xs.map((x,n)=>`<tr><td class="c">${n+1}</td><td class="c">${esc(typeOf(x.it))}</td><td>${esc(x.it.title)}</td><td class="url">${x.it.link?esc(x.it.link):'–'}</td></tr>`).join('')}</tbody></table>`
+      :'<div class="pnote">ยังไม่มีแนวปฏิบัติที่จัดไว้ในมิตินี้</div>'; }
+
+  return {view,setType,setQ,dimSection,pickDim,assign,pickCh,printRows,forDim,dimsOf,auto,list};
 })();
 
 /* =====================================================================
@@ -2011,46 +2293,93 @@ const SP=(()=>{
   function tblEd(path,rows,heads,widths){ return `<div class="tw"><table class="t sp-ed"><thead><tr>${heads.map((x,i)=>`<th${widths&&widths[i]?` style="min-width:${widths[i]}px"`:''}>${x}</th>`).join('')}<th></th></tr></thead><tbody>
     ${rows.map((r,i)=>`<tr>${r.map((c,j)=>`<td><textarea class="cellta" data-sp="${path}.${i}.${j}" rows="${Math.min(8,Math.max(2,String(c).split('\n').length+1))}">${esc(c)}</textarea></td>`).join('')}<td><button class="btn btn-sm btn-danger" data-act="sp-del" data-path="${path}" data-i="${i}" aria-label="ลบแถว">${icon('trash')}</button></td></tr>`).join('')}
     </tbody></table></div><button class="btn btn-navy btn-sm" data-act="sp-add" data-path="${path}" data-cols="${heads.length}">${icon('plus')}เพิ่มแถว</button>`; }
-  const sec=(t,body)=>`<section class="paper unfold sp-sec">${corners(true)}<div class="ph3">${t}</div>${body}</section>`;
-  function editHTML(fy){ const d=doc(fy), ys=[fy-2,fy-1,fy];
-    const FL={n1:'จุดเริ่มต้น',d1:'จุดตัดสินใจแรก',n2:'ด้านซ้าย: ให้คำปรึกษา',n3:'ด้านซ้าย: ปลายทาง',n4:'ด้านขวา: ล้างไต',n5:'แยกซ้าย',n6:'แยกขวา',n7:'กล่องใต้แยกซ้าย',n8:'กล่องใต้แยกขวา',n9:'กล่องรวม (เตรียมฟอกเลือด)',
-      d2:'จุดตัดสินใจ: เฝ้าระวัง',n10:'ด้านซ้าย: รายงานแพทย์',n11:'ด้านขวา: ล้างไตจนครบ',d3:'จุดตัดสินใจ: ประเมินซ้ำ',n12:'ซ้ายล่าง: ยุติการฟอก',n13:'กลางล่าง: ล้างไตจนครบ',n14:'ขวาล่าง: ประเมินหลังฟอก',n15:'ซ้ายสุด: ประเมินหลังฟอก',n16:'จุดสิ้นสุด'};
-    let h='';
-    h+=sec('ส่วนหัวเอกสาร',`<div class="field"><label>ชื่อหน่วยงาน (บรรทัดที่สอง)</label>${inp('unit',d.unit)}</div><p class="help">บรรทัดแรกแสดงเป็น “Service Profile ปี ${fy}” ตามปีงบประมาณที่เลือก</p>`);
-    h+=sec('1. บริบท',`<div class="field"><label>ก. หน้าที่และเป้าหมาย</label>${fld('duty',d.duty,6)}</div><div class="field"><label>ข. ขอบเขตบริการ</label>${fld('scope',d.scope,7)}</div>
-      <div class="field"><label>ค. ผู้รับบริการสำคัญและความต้องการที่สำคัญ (ย่อหน้านำ)</label>${fld('custIntro',d.custIntro,5)}</div>
-      ${d.cust.map((g,gi)=>`<div class="field"><label>กลุ่มผู้รับผลงาน</label>${inp(`cust.${gi}.g`,g.g)}</div>${tblEd(`cust.${gi}.rows`,g.rows,['ผู้รับผลงาน','ความต้องการที่สำคัญ (1 ข้อต่อบรรทัด)'],[150,320])}`).join('<div class="sec-gap"></div>')}
-      <div class="sec-gap"></div><div class="field"><label>ง. ประเด็นคุณภาพที่สำคัญ (ย่อหน้านำ)</label>${fld('qIntro',d.qIntro,3)}</div><div class="field"><label>รายการประเด็นคุณภาพ (1 ข้อต่อบรรทัด)</label>${fld('qList',d.qList,10)}</div>
-      <label class="sp-lab">จ. ความท้าทาย ความเสี่ยงสำคัญ จุดเน้นในการพัฒนา</label>${tblEd('risks',d.risks,['ความเสี่ยง','แนวทางปฏิบัติเพื่อป้องกัน/แก้ไข (1 ข้อต่อบรรทัด)'],[180,320])}
-      <div class="sec-gap"></div><label class="sp-lab">ฉ. ปริมาณงานและทรัพยากร</label>${tblEd('res',d.res,['รายการ','จำนวน','สัดส่วน'],[150,70,160])}
-      <div class="field" style="margin-top:12px"><label>การจัดอัตรากำลัง (1 ข้อต่อบรรทัด)</label>${fld('staffing',d.staffing,4)}</div>`);
-    h+=sec('2.1 Flow chart ขั้นตอนกระบวนการทำงาน',`<p class="help">แก้ข้อความในแต่ละกล่องได้ ตำแหน่งกล่องและลูกศรคงตามต้นฉบับ</p><div class="flow-wrap sm">${flowSVG(d.flow)}</div>
-      <div class="g2">${Object.keys(FN).map(id=>`<div class="field"><label>${FL[id]}</label>${fld('flow.'+id,d.flow[id],2)}</div>`).join('')}</div>`);
-    h+=sec('2.2 กระบวนการสำคัญ',tblEd('kp',d.kp,['กระบวนการสำคัญ','เป้าหมาย/สิ่งที่คาดหวัง','ความเสี่ยง','การออกแบบกระบวนการ','ตัวชี้วัดสำคัญ'],[150,170,160,190,170]));
-    h+=sec('3. ตัวชี้วัดการดำเนินงาน',`<p class="help">ตัวชี้วัดที่ผูกกับระบบ กดปุ่มด้านล่างเพื่อเติมผลปี ${fy} จากข้อมูลรายเดือนในระบบ (เติมเฉพาะช่องที่ยังว่าง)</p>
+  /* ---------- ส่วนแก้ไข (อยู่ในหน้าตั้งค่า) ---------- */
+  const FL={n1:'จุดเริ่มต้น',d1:'จุดตัดสินใจแรก',n2:'ด้านซ้าย: ให้คำปรึกษา',n3:'ด้านซ้าย: ปลายทาง',n4:'ด้านขวา: ล้างไต',n5:'แยกซ้าย',n6:'แยกขวา',n7:'กล่องใต้แยกซ้าย',n8:'กล่องใต้แยกขวา',n9:'กล่องรวม (เตรียมฟอกเลือด)',
+    d2:'จุดตัดสินใจ: เฝ้าระวัง',n10:'ด้านซ้าย: รายงานแพทย์',n11:'ด้านขวา: ล้างไตจนครบ',d3:'จุดตัดสินใจ: ประเมินซ้ำ',n12:'ซ้ายล่าง: ยุติการฟอก',n13:'กลางล่าง: ล้างไตจนครบ',n14:'ขวาล่าง: ประเมินหลังฟอก',n15:'ซ้ายสุด: ประเมินหลังฟอก',n16:'จุดสิ้นสุด'};
+  const EDIT=[
+    {id:'head',ic:'report',t:'ส่วนหัวเอกสาร',f:(d,fy)=>`<div class="field"><label>ชื่อหน่วยงาน (บรรทัดที่สอง)</label>${inp('unit',d.unit)}</div><p class="help">บรรทัดแรกแสดงเป็น “Service Profile ปี ${fy}” ตามปีงบประมาณที่เลือก</p>`},
+    {id:'ctx',ic:'flag',t:'หน้าที่ เป้าหมาย และขอบเขตบริการ',f:d=>`<div class="field"><label>ก. หน้าที่และเป้าหมาย</label>${fld('duty',d.duty,7)}</div><div class="field"><label>ข. ขอบเขตบริการ</label>${fld('scope',d.scope,8)}</div>`},
+    {id:'cust',ic:'users',t:'ผู้รับบริการและความต้องการ',f:d=>`<div class="field"><label>ย่อหน้านำ</label>${fld('custIntro',d.custIntro,5)}</div>
+      ${d.cust.map((g,gi)=>`<div class="field"><label>กลุ่มผู้รับผลงาน</label>${inp(`cust.${gi}.g`,g.g)}</div>${tblEd(`cust.${gi}.rows`,g.rows,['ผู้รับผลงาน','ความต้องการที่สำคัญ (1 ข้อต่อบรรทัด)'],[150,320])}`).join('<div class="sec-gap"></div>')}`},
+    {id:'quality',ic:'award',t:'ประเด็นคุณภาพที่สำคัญ',f:d=>`<div class="field"><label>ย่อหน้านำ</label>${fld('qIntro',d.qIntro,3)}</div><div class="field"><label>รายการ (1 ข้อต่อบรรทัด)</label>${fld('qList',d.qList,11)}</div>`},
+    {id:'risk',ic:'alert',t:'ความท้าทายและความเสี่ยงสำคัญ',f:d=>tblEd('risks',d.risks,['ความเสี่ยง','แนวทางปฏิบัติเพื่อป้องกัน/แก้ไข (1 ข้อต่อบรรทัด)'],[180,320])},
+    {id:'res',ic:'gears',t:'ปริมาณงาน ทรัพยากร และอัตรากำลัง',f:d=>tblEd('res',d.res,['รายการ','จำนวน','สัดส่วน'],[150,70,160])+`<div class="field" style="margin-top:12px"><label>การจัดอัตรากำลัง (1 ข้อต่อบรรทัด)</label>${fld('staffing',d.staffing,4)}</div>`},
+    {id:'flow',ic:'table',t:'Flow chart ขั้นตอนการทำงาน',f:d=>`<p class="help">แก้ข้อความในแต่ละกล่องได้ ตำแหน่งกล่องและลูกศรคงตามต้นฉบับ</p><div class="flow-wrap sm">${flowSVG(d.flow)}</div>
+      <div class="g2">${Object.keys(FN).map(id=>`<div class="field"><label>${FL[id]}</label>${fld('flow.'+id,d.flow[id],2)}</div>`).join('')}</div>`},
+    {id:'kp',ic:'plans',t:'กระบวนการสำคัญ',f:d=>tblEd('kp',d.kp,['กระบวนการสำคัญ','เป้าหมาย/สิ่งที่คาดหวัง','ความเสี่ยง','การออกแบบกระบวนการ','ตัวชี้วัดสำคัญ'],[150,170,160,190,170])},
+    {id:'kpi',ic:'target',t:'ตัวชี้วัดการดำเนินงาน',f:(d,fy)=>{ const ys=[fy-2,fy-1,fy]; return `<p class="help">ปุ่ม “เติมผลปี ${fy} จากระบบ” ใช้ผลรายเดือนของตัวชี้วัดในระบบ เติมเฉพาะช่องที่ยังว่าง</p>
       <div class="tw"><table class="t sp-ed"><thead><tr><th style="min-width:130px">ประเด็นคุณภาพ</th><th style="min-width:230px">ตัวชี้วัด</th><th style="min-width:90px">เป้าหมาย</th>${ys.map(y=>`<th style="min-width:80px">ปี ${y}</th>`).join('')}<th></th></tr></thead><tbody>
-      ${d.kpis.map((r,i)=>`<tr><td><textarea class="cellta" rows="2" data-sp="kpis.${i}.q">${esc(r.q)}</textarea></td><td><textarea class="cellta" rows="2" data-sp="kpis.${i}.name">${esc(r.name)}</textarea>${r.kid?`<a class="sp-link" href="#/kpi/${r.kid}">ดูผลรายเดือน ›</a>`:''}</td>
+      ${d.kpis.map((r,i)=>`<tr><td><textarea class="cellta" rows="2" data-sp="kpis.${i}.q">${esc(r.q)}</textarea></td><td><textarea class="cellta" rows="2" data-sp="kpis.${i}.name">${esc(r.name)}</textarea></td>
         <td><textarea class="cellta" rows="2" data-sp="kpis.${i}.t">${esc(r.t)}</textarea></td>${ys.map(y=>`<td><textarea class="cellta" rows="2" data-sp="kpis.${i}.v.${y}">${esc((r.v||{})[y]??'')}</textarea></td>`).join('')}
         <td><button class="btn btn-sm btn-danger" data-act="sp-del" data-path="kpis" data-i="${i}" aria-label="ลบตัวชี้วัด">${icon('trash')}</button></td></tr>`).join('')}</tbody></table></div>
-      <div class="btn-row" style="justify-content:flex-start;margin-top:10px"><button class="btn btn-navy btn-sm" data-act="sp-add-kpi">${icon('plus')}เพิ่มตัวชี้วัด</button><button class="btn btn-gold btn-sm" data-act="sp-fill">${icon('sync')}เติมผลปี ${fy} จากระบบ</button></div>`);
-    h+=sec('4. กระบวนการหรือระบบงานเพื่อบรรลุเป้าหมาย',`<div class="field"><label>4.1 ระบบงานที่ใช้อยู่ในปัจจุบัน (1 ข้อต่อบรรทัด)</label>${fld('sys',d.sys,4)}</div>
-      <div class="field"><label>WI ที่ใช้ในหน่วยงาน</label>${fld('wi',d.wi,11)}</div><div class="field"><label>มาตรฐานการปฏิบัติงาน (SOP)</label>${fld('sop',d.sop,2)}</div><div class="field"><label>แบบประเมิน</label>${fld('forms',d.forms,5)}</div>`);
-    h+=sec('5. การพัฒนางานปีที่ผ่านมา',d.dev.map((x,i)=>`<div class="sp-dev"><div class="field"><label>หัวข้อ</label>${inp(`dev.${i}.h`,x.h)}</div><div class="field"><label>รายการผลงาน (1 เรื่องต่อบรรทัด)</label>${fld(`dev.${i}.x`,x.x,Math.min(14,lines(x.x).length+2))}</div>
-      <button class="btn btn-sm btn-danger" data-act="sp-del" data-path="dev" data-i="${i}">${icon('trash')}ลบหัวข้อนี้</button></div>`).join('')+`<button class="btn btn-navy btn-sm" data-act="sp-add-dev">${icon('plus')}เพิ่มหัวข้อผลงาน</button>`);
-    h+=sec('6. แผนพัฒนาต่อเนื่อง และผู้ลงนาม',tblEd('plan',d.plan,['เรื่อง','ระยะเวลาดำเนินการ'],[300,150])+`<div class="row2" style="margin-top:16px">
+      <div class="btn-row" style="justify-content:flex-start;margin-top:10px"><button class="btn btn-navy btn-sm" data-act="sp-add-kpi">${icon('plus')}เพิ่มตัวชี้วัด</button><button class="btn btn-gold btn-sm" data-act="sp-fill">${icon('sync')}เติมผลปี ${fy} จากระบบ</button></div>`; }},
+    {id:'sys',ic:'sheet',t:'ระบบงาน WI SOP และแบบประเมิน',f:d=>`<div class="field"><label>ระบบงานที่ใช้อยู่ในปัจจุบัน (1 ข้อต่อบรรทัด)</label>${fld('sys',d.sys,4)}</div>
+      <div class="field"><label>WI ที่ใช้ในหน่วยงาน</label>${fld('wi',d.wi,11)}</div><div class="field"><label>มาตรฐานการปฏิบัติงาน (SOP)</label>${fld('sop',d.sop,2)}</div><div class="field"><label>แบบประเมิน</label>${fld('forms',d.forms,5)}</div>`},
+    {id:'dev',ic:'spark',t:'ผลงานพัฒนาปีที่ผ่านมา',f:d=>d.dev.map((x,i)=>`<div class="sp-dev"><div class="field"><label>หัวข้อ</label>${inp(`dev.${i}.h`,x.h)}</div><div class="field"><label>รายการผลงาน (1 เรื่องต่อบรรทัด)</label>${fld(`dev.${i}.x`,x.x,Math.min(14,lines(x.x).length+2))}</div>
+      <button class="btn btn-sm btn-danger" data-act="sp-del" data-path="dev" data-i="${i}">${icon('trash')}ลบหัวข้อนี้</button></div>`).join('')+`<button class="btn btn-navy btn-sm" data-act="sp-add-dev">${icon('plus')}เพิ่มหัวข้อผลงาน</button>`},
+    {id:'plan',ic:'calendar',t:'แผนพัฒนาต่อเนื่องและผู้ลงนาม',f:d=>tblEd('plan',d.plan,['เรื่อง','ระยะเวลาดำเนินการ'],[300,150])+`<div class="row2" style="margin-top:16px">
       <div class="field"><label>ตำแหน่งผู้ลงนามซ้าย</label>${inp('sign.l',d.sign.l)}</div><div class="field"><label>ชื่อผู้ลงนามซ้าย (เว้นว่างได้)</label>${inp('sign.ln',d.sign.ln)}</div>
-      <div class="field"><label>ตำแหน่งผู้ลงนามขวา</label>${inp('sign.r',d.sign.r)}</div><div class="field"><label>ชื่อผู้ลงนามขวา (เว้นว่างได้)</label>${inp('sign.rn',d.sign.rn)}</div></div>`);
+      <div class="field"><label>ตำแหน่งผู้ลงนามขวา</label>${inp('sign.r',d.sign.r)}</div><div class="field"><label>ชื่อผู้ลงนามขวา (เว้นว่างได้)</label>${inp('sign.rn',d.sign.rn)}</div></div>`}
+  ];
+  function statusLine(fy){ const prevYears=Object.keys(S.sp).map(Number).filter(y=>y<fy&&stored(y));
+    return stored(fy)?'ฉบับที่แก้ไขแล้วของปีงบประมาณนี้':fy===2569&&!prevYears.length?'ต้นฉบับปี 2569':prevYears.length?`ยังไม่มีฉบับของปีนี้ ใช้เนื้อหาจากปี ${Math.max(...prevYears)} — แก้ไขเมื่อไรจะบันทึกเป็นฉบับปี ${fy}`:`ยังไม่มีฉบับของปีนี้ ใช้เนื้อหาจากต้นฉบับปี 2569 — แก้ไขเมื่อไรจะบันทึกเป็นฉบับปี ${fy}`; }
+  function settingsHTML(sec){ const fy=FY, d=doc(fy), cur=EDIT.find(x=>x.id===sec);
+    let h=`<section class="frame panel unfold">${corners()}<h3>${icon('report')}Service Profile ปี ${fy}</h3><p class="hint">${statusLine(fy)} · เลือกส่วนที่ต้องการแก้ไขหรืออัปเดต ระบบบันทึกให้อัตโนมัติขณะพิมพ์</p>
+      <div class="sp-pick">${EDIT.map((x,i)=>`<a class="sp-pickb${cur===x?' on':''}" href="#/settings/sp/${x.id}"><i>${pad2(i+1)}</i>${icon(x.ic)}<span>${x.t}</span></a>`).join('')}</div>
+      <div class="btn-row" style="margin-top:14px"><a class="btn btn-ghost" href="#/sp">${icon('report')}ดูหน้า Service Profile</a><button class="btn btn-gold" data-act="sp-print">${icon('pdf')}บันทึกเป็น PDF ตามต้นฉบับ</button></div></section>`;
+    if(cur) h+=`<section class="paper unfold sp-sec" id="spEd">${corners(true)}<div class="ph3">${icon(cur.ic)}${cur.t}</div>${cur.f(d,fy)}
+      <div class="btn-row" style="margin-top:16px">${(()=>{ const i=EDIT.indexOf(cur), n=EDIT[i+1]; return n?`<a class="btn btn-ghost" href="#/settings/sp/${n.id}">ส่วนถัดไป: ${n.t} ›</a>`:''; })()}<a class="btn btn-navy" href="#/sp">${icon('check')}เสร็จแล้ว ดูหน้า Service Profile</a></div></section>`;
     return h; }
 
-  function view(mode){ const fy=FY, edit=mode==='edit';
-    const prevYears=Object.keys(S.sp).map(Number).filter(y=>y<fy&&stored(y));
-    let h=pageHead('SERVICE PROFILE',`Service Profile ปี ${fy}`,`${stored(fy)?'ฉบับที่บันทึกไว้ของปีงบประมาณนี้':fy===2569&&!prevYears.length?'ต้นฉบับปี 2569 (ยังไม่ได้แก้ไข)':prevYears.length?`ยังไม่มีฉบับของปีนี้ แสดงจากปี ${Math.max(...prevYears)} — แก้ไขเมื่อไรจะบันทึกเป็นฉบับปี ${fy}`:`ยังไม่มีฉบับของปีนี้ แสดงจากต้นฉบับปี 2569 — แก้ไขเมื่อไรจะบันทึกเป็นฉบับปี ${fy}`}`);
-    h+=`<div class="toolbar reveal"><div class="chips"><a class="chip${edit?'':' on'}" href="#/sp"><b>VIEW</b>ดูเอกสาร</a><a class="chip${edit?' on':''}" href="#/sp/edit"><b>EDIT</b>แก้ไข</a></div>
-      <button class="btn btn-gold" data-act="sp-print">${icon('pdf')}พิมพ์ PDF ตามต้นฉบับ</button></div>`;
-    if(edit) return h+editHTML(fy)+`<div class="doc-actions" style="margin-top:6px"><a class="btn btn-ghost" href="#/sp">ดูเอกสาร</a><button class="btn btn-gold" data-act="sp-print">${icon('pdf')}พิมพ์ PDF ตามต้นฉบับ</button></div>`;
-    return h+`<div class="sp-stage reveal"><div class="sp-page"><div class="spdoc">${docHTML(fy)}</div></div></div>`; }
-  function fit(){ const st=$('#app .sp-stage'), pg=st&&st.querySelector('.sp-page'); if(!pg) return; const w=st.clientWidth, z=Math.min(1,(w-4)/794); pg.style.zoom=z; }
-  window.addEventListener('resize',()=>{ clearTimeout(fit._t); fit._t=setTimeout(fit,150); });
+  /* ---------- หน้าเว็บแอป Service Profile ---------- */
+  const strip=t=>String(t||'').replace(/^\s*(\d+(\.\d+)*\s*[.)]?|[-•])\s*/,'').trim();
+  const numTag=t=>(String(t||'').match(/^\s*(\d+(?:\.\d+)*)/)||[])[1]||'';
+  const ulist=t=>`<ul class="sp-ul">${lines(t).map(x=>`<li>${esc(strip(x))}</li>`).join('')}</ul>`;
+  const AWARD=[[/ดีเด่น/,'ดีเด่น','a1'],[/ดีมาก/,'ดีมาก','a2'],[/ชมเชย/,'ชมเชย','a4'],[/รางวัลพิเศษ/,'รางวัลพิเศษ','a1'],[/ตีพิมพ์/,'ตีพิมพ์','a3'],[/ระดับดี/,'ระดับดี','a3']];
+  function cellSt(r,y){ if(!r.kid||!KPIS.find(k=>k.id===r.kid)) return ''; const v=num(String((r.v||{})[y]??'').split(/[\s(]/)[0]); if(v==null) return ''; return status(kpiDef(r.kid),v); }
+  function viewApp(fy){ const d=doc(fy), ys=[fy-2,fy-1,fy];
+    const jumps=[['sp-ctx','บริบท'],['sp-cust','ผู้รับบริการ'],['sp-q','ประเด็นคุณภาพ'],['sp-risk','ความเสี่ยง'],['sp-proc','กระบวนการ'],['sp-kpi','ตัวชี้วัด'],['sp-sys','ระบบงาน'],['sp-dev','ผลงาน'],['sp-plan','แผนพัฒนา']];
+    let h=pageHead(`SERVICE PROFILE · ปีงบประมาณ ${fy}`,`Service Profile ปี ${fy}`,`${esc(d.unit)} · ${statusLine(fy)}`);
+    h+=`<div class="toolbar reveal"><div class="chips">${jumps.map(j=>`<a class="chip" href="#${j[0]}" data-jump="${j[0]}">${j[1]}</a>`).join('')}</div></div>
+      <div class="doc-actions reveal"><button class="btn btn-gold" data-act="sp-print">${icon('pdf')}บันทึกเป็น PDF ตามต้นฉบับ</button><a class="btn btn-ghost" href="#/settings/sp/ctx">${icon('gear')}แก้ไขที่หน้าตั้งค่า</a></div>`;
+    // 1 บริบท
+    h+=secTitle('CONTEXT','บริบทของหน่วยงาน',null,'sp-ctx')+`<div class="sp-two">
+      <section class="frame panel unfold">${corners()}<h3>${icon('flag')}หน้าที่และเป้าหมาย</h3><p class="sp-p">${ml(d.duty)}</p></section>
+      <section class="frame panel unfold">${corners()}<h3>${icon('calendar')}ขอบเขตบริการ</h3><p class="sp-p">${ml(d.scope)}</p></section></div>`;
+    h+=`<div class="sp-sub">ปริมาณงานและทรัพยากร</div><section class="stats sp-res">${d.res.map((r,i)=>`<div class="frame stat unfold" style="--i:${i}">${corners()}<div class="s-ico">${icon(['users','users','gears','plans'][i]||'plans')}</div><div class="num">${esc(r[1]||'–')}</div><div class="lab">${esc(r[0])}</div><div class="sp-ratio">${esc(r[2]||'')}</div></div>`).join('')}
+      <div class="frame stat unfold">${corners()}<div class="s-ico">${icon('clock')}</div><div class="num txt sm">${lines(d.staffing).length} รูปแบบ</div><div class="lab">การจัดอัตรากำลัง</div><div class="sp-ratio">ดูรายละเอียดด้านล่าง</div></div></section>
+      <section class="frame panel unfold">${corners()}<h3>${icon('users')}การจัดอัตรากำลัง</h3>${ulist(d.staffing)}</section>`;
+    // 2 ผู้รับบริการ
+    h+=secTitle('CUSTOMERS','ผู้รับบริการสำคัญและความต้องการ',`${d.cust.reduce((a,g)=>a+g.rows.length,0)} กลุ่ม`,'sp-cust')+`<p class="sp-intro reveal">${ml(d.custIntro)}</p>`;
+    d.cust.forEach(g=>{ h+=`<div class="sp-sub">${esc(strip(g.g)||g.g)}</div><div class="sp-grid">${g.rows.map(r=>`<div class="frame sp-card unfold">${corners()}<div class="sp-ch"><span class="tag">${esc(numTag(r[0])||'•')}</span><b>${esc(strip(r[0]))}</b></div>${ulist(r[1])}</div>`).join('')}</div>`; });
+    // 3 ประเด็นคุณภาพ
+    h+=secTitle('KEY QUALITY ISSUES','ประเด็นคุณภาพที่สำคัญ',`${lines(d.qList).length} ประเด็น`,'sp-q')+`<p class="sp-intro reveal">${ml(d.qIntro)}</p>
+      <div class="now-list">${lines(d.qList).map((x,i)=>`<div class="now-item unfold"><span class="tag">${numTag(x)||i+1}</span><span class="sp-li">${esc(strip(x))}</span></div>`).join('')}</div>`;
+    // 4 ความเสี่ยง
+    h+=secTitle('KEY RISKS','ความท้าทาย ความเสี่ยงสำคัญ และจุดเน้นในการพัฒนา',`${d.risks.length} เรื่อง`,'sp-risk')+`<div class="sp-grid">${d.risks.map((r,i)=>`<div class="frame sp-card risk unfold">${corners()}<div class="sp-ch"><span class="tag">${numTag(r[0])||i+1}</span><b>${esc(strip(r[0]))}</b></div><div class="sp-k">แนวทางป้องกันและแก้ไข</div>${ulist(r[1])}</div>`).join('')}</div>`;
+    // 5 กระบวนการ
+    h+=secTitle('KEY PROCESSES','กระบวนการสำคัญ',null,'sp-proc')+`<section class="paper unfold">${corners(true)}<div class="ph3">${icon('table')}ขั้นตอนกระบวนการทำงาน</div><div class="flow-wrap web">${flowSVG(d.flow)}</div></section>
+      <div class="sp-grid one">${d.kp.map((r,i)=>`<div class="frame sp-card kp unfold">${corners()}<div class="sp-ch"><span class="tag">${numTag(r[0])||i+1}</span><b>${esc(strip(r[0]))}</b></div>
+        <div class="sp-kp">${[['เป้าหมาย / สิ่งที่คาดหวัง',r[1]],['ความเสี่ยงสำคัญ',r[2]],['การออกแบบกระบวนการ',r[3]],['ตัวชี้วัดสำคัญ',r[4]]].map(([l,v])=>`<div><div class="sp-k">${l}</div>${ulist(v)}</div>`).join('')}</div></div>`).join('')}</div>`;
+    // 6 ตัวชี้วัด
+    const last=ys.slice().reverse().find(y=>d.kpis.some(r=>String((r.v||{})[y]??'').trim()))||fy, sts=d.kpis.map(r=>cellSt(r,last));
+    h+=secTitle('PERFORMANCE','ตัวชี้วัดการดำเนินงาน',`${d.kpis.length} ตัวชี้วัด`,'sp-kpi')+`<section class="stats">${statBox('target',d.kpis.length,'ตัวชี้วัดทั้งหมด','Indicators',1)}${statBox('award',sts.filter(s=>s==='pass').length,'ผ่านเกณฑ์ ปี '+last,'Passed',2)}${statBox('alert',sts.filter(s=>s==='fail').length,'ไม่ผ่านเกณฑ์ ปี '+last,'Not passed',3)}${statBox('calendar',ys[0]+'–'+ys[2],'ผลย้อนหลัง 3 ปี','Trend',4,'sm')}</section>`;
+    const groups=[]; d.kpis.forEach((r,i)=>{ const g=groups[groups.length-1]; if(g&&g.q===r.q) g.rows.push([r,i]); else groups.push({q:r.q,rows:[[r,i]]}); });
+    h+=`<section class="paper unfold">${corners(true)}${groups.map(g=>`<div class="sp-kg">${esc(String(g.q).replace(/\n/g,' '))}</div><div class="tw"><table class="t sp-kt"><thead><tr><th>ตัวชี้วัด</th><th class="c">เป้าหมาย</th>${ys.map(y=>`<th class="c">ปี ${y}</th>`).join('')}</tr></thead><tbody>
+      ${g.rows.map(([r,i])=>`<tr><td><b class="sp-no">${i+1}</b>${r.kid&&KPIS.find(k=>k.id===r.kid)?`<a href="#/kpi/${r.kid}">${esc(r.name)}</a>`:esc(r.name)}</td><td class="c nowrap" data-l="เป้าหมาย">${esc(r.t)}</td>${ys.map(y=>{ const v=String((r.v||{})[y]??'').trim(), s=cellSt(r,y); return `<td class="c" data-l="ปี ${y}">${v?`<span class="sp-v ${s}">${ml(v)}</span>`:'<span class="sp-v none">–</span>'}</td>`; }).join('')}</tr>`).join('')}</tbody></table></div>`).join('')}
+      <p class="help">สีเขียว = ผ่านเกณฑ์ · สีแดง = ไม่ผ่านเกณฑ์ เทียบกับเป้าหมายของตัวชี้วัดในระบบ · กดชื่อตัวชี้วัดเพื่อดูผลรายเดือน</p></section>`;
+    // 7 ระบบงาน
+    const sys=[['ระบบงานที่ใช้อยู่ในปัจจุบัน','plans',d.sys],['WI ที่ใช้ในหน่วยงาน','sheet',d.wi],['มาตรฐานการปฏิบัติงาน (SOP)','shield',d.sop],['แบบประเมิน','check',d.forms]];
+    h+=secTitle('WORK SYSTEMS','กระบวนการหรือระบบงานเพื่อบรรลุเป้าหมาย',null,'sp-sys')+`<div class="sp-two">${sys.map(([t,ic,x])=>`<section class="frame panel unfold">${corners()}<h3>${icon(ic)}${t}<span class="sp-cnt">${lines(x).length}</span></h3>${ulist(x)}</section>`).join('')}</div>`;
+    // 8 ผลงาน
+    h+=secTitle('ACHIEVEMENTS','การพัฒนางานปีที่ผ่านมา',`${d.dev.reduce((a,x)=>a+lines(x.x).length,0)} ผลงาน`,'sp-dev')+`<div class="sp-tl">${d.dev.map(x=>{ const y=(x.h.match(/(\d{4})/)||[])[1]||''; const its=lines(x.x);
+      return `<div class="sp-yr unfold"><div class="sp-yb"><small>ปี</small>${esc(y)}<i>${its.length} ผลงาน</i></div><div class="sp-items"><div class="sp-yh">${esc(x.h)}</div>${its.map(t=>{ const a=AWARD.find(w=>w[0].test(t)); return `<div class="sp-aw">${a?`<span class="aw ${a[2]}">${a[1]}</span>`:''}<span>${esc(strip(t))}</span></div>`; }).join('')}</div></div>`; }).join('')}</div>`;
+    // 9 แผนพัฒนา
+    h+=secTitle('IMPROVEMENT PLAN','แผนพัฒนาต่อเนื่อง',`${d.plan.length} เรื่อง`,'sp-plan')+`<div class="now-list one">${d.plan.map((r,i)=>`<div class="now-item unfold"><span class="tag">${numTag(r[0])||i+1}</span><span class="sp-li">${esc(strip(r[0]))}<span class="sp-when">${icon('calendar')}${esc(r[1])}</span></span></div>`).join('')}</div>`;
+    h+=`<div class="doc-actions" style="margin-top:26px"><button class="btn btn-gold" data-act="sp-print">${icon('pdf')}บันทึกเป็น PDF ตามต้นฉบับ</button><a class="btn btn-ghost" href="#/settings/sp/ctx">${icon('gear')}แก้ไขที่หน้าตั้งค่า</a></div>`;
+    return h; }
+  function view(){ return viewApp(FY); }
+  function fit(){}
 
   function onInput(el){ const fy=FY, d=own(fy); setP(d,el.dataset.sp,el.value); save(fy);
     if(el.dataset.sp.startsWith('flow.')){ const w=$('#app .flow-wrap.sm'); if(w){ clearTimeout(onInput._t); onInput._t=setTimeout(()=>{ w.innerHTML=flowSVG(d.flow); },300); } } }
@@ -2072,7 +2401,7 @@ const SP=(()=>{
     const done=()=>{ document.body.classList.remove('printing','sp-print'); const s=document.getElementById('pgSP'); if(s) s.remove(); window.removeEventListener('afterprint',done); };
     window.addEventListener('afterprint',done); const old=document.title; document.title=`Service Profile ปี ${fy} หน่วยไตเทียม`;
     setTimeout(()=>{ window.print(); document.title=old; },60); }
-  return {view,fit,onInput,act,print,docHTML,doc};
+  return {view,fit,onInput,act,print,docHTML,doc,settingsHTML};
 })();
 
 /* ---------- แบบประเมินสมรรถนะ (บทที่ 8) ---------- */
@@ -3640,7 +3969,7 @@ function init() {
   if (c) { try { applyData(JSON.parse(c), true); } catch (e) {} }
   return load(true);
 }
-return { init, load, view, nowShowing, totals, settingsHTML, setYear: setYearFromHost, onRoute, makePdf, printJobs, ROUTES,
+return { init, load, view, nowShowing, totals, settingsHTML, setYear: setYearFromHost, onRoute, makePdf, printJobs, ROUTES, openModal, closeModal,
   years: () => S.data ? yearList() : [], hasData: () => !!S.data, busy: () => !!S.busy, ticket: (s, i) => ticket(s, i), strategies: () => S.data ? strategies() : [], stratStats };
 })();
 
@@ -3704,12 +4033,14 @@ function viewDim(id){ const d=dimById(id); if(!d) return viewHome();
   h+=`<div class="toolbar reveal"><div class="chips">
       <a class="chip" href="#sec-k" data-jump="sec-k"><b>${ks.length}</b>ตัวชี้วัด</a>
       ${['mgmt','safety','env'].includes(d.id)?`<a class="chip" href="#sec-x" data-jump="sec-x"><b>LIVE</b>${({mgmt:'ภาระงาน',safety:'ความเสี่ยง',env:'น้ำ RO รายวัน'})[d.id]}</a>`:''}
+      <a class="chip" href="#sec-w" data-jump="sec-w"><b>${WI.forDim(d.id).length}</b>WI · SOP</a>
       <a class="chip" href="#sec-c" data-jump="sec-c"><b>${cs.length}</b>บทจากคู่มือ</a>
       ${d.ap?`<a class="chip" href="#sec-a" data-jump="sec-a"><b>AP</b>${d.ap.includes('jobs')?'ตำแหน่งงาน':'แผนปฏิบัติงาน'}</a>`:''}</div>
     <button class="btn btn-gold" data-act="print-dim" data-id="${d.id}">${icon('pdf')}พิมพ์รายงานมิตินี้</button></div>`;
   h+=secTitle('INDICATORS','ตัวชี้วัด',`${ks.length} ตัวชี้วัด`,'sec-k')+`<section class="tickets">${ks.map(o=>kpiTicket(o.k,o.c)).join('')}</section>`;
   const live=d.id==='mgmt'?EXT.prodHTML(FY):d.id==='safety'?EXT.riskHTML(FY):d.id==='env'?EXT.roHTML():'';
   if(live) h+='<div class="sec-gap"></div>'+secTitle('LIVE DATA','ข้อมูลจากระบบงานของหน่วย',null,'sec-x')+live;
+  h+=WI.dimSection(d);
   h+='<div class="sec-gap"></div>'+secTitle('MASTER MANUAL','บทจากคู่มือระบบงาน',`${cs.length} บท`,'sec-c')+`<section class="tickets">${cs.map(chTicket).join('')}</section>`;
   if(d.ap&&d.ap.includes('plans')){ const t=AP.totals(), ss=AP.strategies();
     h+='<div class="sec-gap"></div>'+secTitle('ACTION PLAN','แผนปฏิบัติงาน ปีงบประมาณ '+FY,AP.hasData()?`${t.p} แผนงาน · ${t.a} กิจกรรม`:'','sec-a');
@@ -3775,7 +4106,7 @@ function viewChapter(no){ const ch=CHAPTERS.find(c=>c.no===+no); if(!ch) return 
   let h=pageHead(`CHAPTER ${pad2(ch.no)} · MASTER MANUAL`,`บทที่ ${ch.no} ${ch.title}`,d?`มิติ${d.nameH}`:null,tags);
   h+=`<div class="toolbar reveal" style="justify-content:center">${backBtn(d)}<span class="chip on"><b>READY</b>ความพร้อม <span id="chPct">${p}</span>%</span><button class="btn btn-gold" data-act="print-ch" data-id="${ch.no}">${icon('pdf')}พิมพ์บทนี้เป็น PDF กรอบทอง</button></div>`;
   h+=`<section class="paper cbody reveal">${corners(true)}${ch.blocks.map((b,i)=>renderBlock(ch,b,i,st,'web')).join('')}</section>`;
-  h+=`<section class="paper unfold">${corners(true)}<div class="ph3">${icon('link')}หลักฐานอ้างอิงของบทนี้</div><p class="help">แนบลิงก์เอกสาร รูป หรือ WI ให้ผู้เยี่ยมสำรวจเปิดดูได้ เช่น ลิงก์ Google Drive</p><div id="linkRows">${linkRows(st)}</div><button class="btn btn-navy btn-sm" data-act="ln-add">${icon('plus')}เพิ่มลิงก์หลักฐาน</button></section>`;
+  h+=`<section class="paper unfold">${corners(true)}<div class="ph3">${icon('link')}หลักฐานอ้างอิงของบทนี้</div><p class="help">แนบลิงก์เอกสาร รูป หรือ WI ให้ผู้เยี่ยมสำรวจเปิดดูได้ เช่น ลิงก์ Google Drive หรือกด “เลือกจากคลัง WI” เพื่อแนบเอกสารที่มีอยู่แล้วพร้อมลิงก์จริง</p><div id="linkRows">${linkRows(st)}</div><div class="btn-row" style="justify-content:flex-start"><button class="btn btn-gold btn-sm" data-act="wi-pick-ch">${icon('book')}เลือกจากคลัง WI</button><button class="btn btn-navy btn-sm" data-act="ln-add">${icon('plus')}เพิ่มลิงก์หลักฐาน</button></div></section>`;
   const sib=d?dimChapters(d):CHAPTERS, i=sib.indexOf(ch), prev=sib[i-1], next=sib[i+1];
   h+=`<div class="navs">${prev?`<a class="btn btn-ghost" href="#/ch/${prev.no}">‹ บทที่ ${prev.no}</a>`:'<span></span>'}${next?`<a class="btn btn-ghost" href="#/ch/${next.no}">บทที่ ${next.no} ›</a>`:''}</div>`;
   return h; }
@@ -3792,7 +4123,7 @@ function viewReports(){
   return pageHead('REPORTS','พิมพ์รายงาน','รวมรายงานทุกแบบไว้ที่เดียว บันทึกเป็น PDF ได้จากหน้าต่างพิมพ์')+
   `<div class="rep-grid">
    <section class="frame panel unfold">${corners()}<h3>${icon('report')}Service Profile</h3><p class="hint">รูปแบบเดียวกับไฟล์ Word ต้นฉบับ · ปีงบประมาณ ${FY}</p>
-     <div class="btn-col">${b('data-act="sp-print"','pdf','พิมพ์ Service Profile ปี '+FY,'btn-gold')}<a class="btn btn-ghost" href="#/sp/edit">${icon('save')}แก้ไข Service Profile</a></div></section>
+     <div class="btn-col">${b('data-act="sp-print"','pdf','พิมพ์ Service Profile ปี '+FY,'btn-gold')}<a class="btn btn-ghost" href="#/settings/sp">${icon('gear')}แก้ไข Service Profile (หน้าตั้งค่า)</a></div></section>
    <section class="frame panel unfold">${corners()}<h3>${icon('plans')}แผนปฏิบัติงาน</h3><p class="hint">รูปแบบเดียวกับระบบ Action plan เดิม · ปีงบประมาณ ${FY}</p>
      <div class="btn-col">${b('data-ap="pdf"','pdf','สร้างไฟล์ PDF แผนปฏิบัติงาน','btn-gold')}${b('data-ap="jobs-print"','users','พิมพ์คำบรรยายลักษณะงานและการมอบหมายงาน')}</div></section>
    <section class="frame panel unfold">${corners()}<h3>${icon('report')}รายงานรายมิติ</h3><p class="hint">ตัวชี้วัด แผนและกิจกรรม และความพร้อมของคู่มือ · กรอบทองลายประตูดัด</p>
@@ -3805,7 +4136,9 @@ function viewReports(){
   <p class="hint" style="text-align:center;margin-top:14px">รายงานรายตัวชี้วัด พิมพ์ได้จากหน้ารายละเอียดของตัวชี้วัดแต่ละตัว</p>`; }
 
 /* ---------- หน้าตั้งค่า ---------- */
-function viewSettings(){ return pageHead('SETTINGS','ตั้งค่า','การเชื่อมต่อ Google Sheet ข้อมูลหน่วยงาน ยุทธศาสตร์ และบุคลากร')+
+function viewSettings(sub,sec){ const tabs=`<div class="toolbar reveal"><div class="chips"><a class="chip${sub==='sp'?'':' on'}" href="#/settings"><b>01</b>การเชื่อมต่อและข้อมูลหน่วยงาน</a><a class="chip${sub==='sp'?' on':''}" href="#/settings/sp"><b>02</b>แก้ไข Service Profile</a></div></div>`;
+  if(sub==='sp') return pageHead('SETTINGS · SERVICE PROFILE','แก้ไขและอัปเดต Service Profile','เลือกส่วนที่ต้องการแก้ไข · ปีงบประมาณ '+FY)+tabs+SP.settingsHTML(sec);
+  return pageHead('SETTINGS','ตั้งค่า','การเชื่อมต่อ Google Sheet ข้อมูลหน่วยงาน ยุทธศาสตร์ และบุคลากร')+tabs+
   `<div class="set-grid" style="margin-bottom:22px"><section class="frame panel unfold">${corners()}<h3>${icon('sheet')}ตัวชี้วัดและคู่มือ</h3>
    <p class="hint">วางลิงก์ Web App ของ Apps Script (ลงท้ายด้วย /exec) ข้อมูลที่บันทึกในเครื่องจะส่งขึ้น Google Sheet ให้อัตโนมัติ แผ่นงานที่ยังไม่มีระบบจะสร้างให้เอง</p>
    <div class="field"><label for="apiIn">ลิงก์ Web App</label><input class="inp url-box" id="apiIn" value="${esc(API)}" placeholder="https://script.google.com/macros/s/…/exec"></div>
@@ -3817,7 +4150,7 @@ function viewSettings(){ return pageHead('SETTINGS','ตั้งค่า','ก
 function activeDim(){ if(CUR.v==='d') return dimById(CUR.id); if(CUR.v==='kpi') return dimOfKpi(CUR.id); if(CUR.v==='ch') return dimOfCh(CUR.no); if(CUR.v==='ap') return dimOfAp(CUR.page); return null; }
 function renderNav(){ const r=CUR, ad=activeDim();
   const item=(href,ic,th,en,active,extra='',cls='')=>`<a class="nav-item ${cls} ${active?'active':''}" href="${href}"><span class="nav-ico">${icon(ic)}</span><span class="lbl"><b>${th}</b><small>${en}</small></span>${extra}</a>`;
-  let h=`<div class="nav-label">OVERVIEW · ภาพรวม</div>`+item('#/','home','หน้าหลัก','OVERVIEW',r.v==='home')+item('#/sp','report','Service Profile','ปี '+FY,r.v==='sp');
+  let h=`<div class="nav-label">OVERVIEW · ภาพรวม</div>`+item('#/','home','หน้าหลัก','OVERVIEW',r.v==='home')+item('#/sp','report','Service Profile','ปี '+FY,r.v==='sp')+item('#/wi','book','คลัง WI · SOP','WORK INSTRUCTIONS',r.v==='wi',`<span class="cnt" title="จำนวนเอกสาร">${WI.list().length}</span>`);
   h+=`<div class="nav-label">DIMENSIONS · มิติงาน</div>`;
   DIMS.forEach(d=>{ const ks=dimKpis(d), p=ks.filter(o=>o.c.st==='pass').length;
     h+=item(`#/d/${d.id}`,d.ic,d.shortH,`${pad2(dimNo(d))} · ${d.ens}`,ad===d,`<span class="cnt" title="ผ่านเกณฑ์">${p}/${ks.length}</span>`);
@@ -3833,8 +4166,9 @@ function setTitle(){ let k='OVERVIEW', t='หน้าหลัก';
   else if(CUR.v==='ch'){ k='MASTER MANUAL'; t='บทที่ '+CUR.no; }
   else if(CUR.v==='ap'){ const x=AP.ROUTES.find(z=>z.id===CUR.page); k=x?x.en.toUpperCase():'ACTION PLAN'; t=x?x.th:'แผนปฏิบัติงาน'; }
   else if(CUR.v==='reports'){ k='REPORTS'; t='พิมพ์รายงาน'; }
+  else if(CUR.v==='wi'){ k='WORK INSTRUCTIONS'; t='คลังแนวปฏิบัติ WI · SOP'; }
   else if(CUR.v==='sp'){ k='SERVICE PROFILE'; t='Service Profile ปี '+FY; }
-  else if(CUR.v==='settings'){ k='SETTINGS'; t='ตั้งค่า'; }
+  else if(CUR.v==='settings'){ k='SETTINGS'; t=CUR.sub==='sp'?'แก้ไข Service Profile':'ตั้งค่า'; }
   $('#tbKicker').textContent=k; $('#tbTitle').textContent=t; }
 
 /* ---------- เอฟเฟกต์ ---------- */
@@ -3875,15 +4209,16 @@ function render(quiet){ const ae=document.activeElement; if(ae&&ae!==document.bo
   else if(parts[0]==='ch'){ CUR={v:'ch',no:+parts[1]}; html=viewChapter(parts[1]); }
   else if(parts[0]==='ap'&&AP.ROUTES.some(r=>r.id===parts[1])){ CUR={v:'ap',page:parts[1],arg:+parts[2]||0}; html=viewAP(parts[1],+parts[2]||0); }
   else if(parts[0]==='reports'){ CUR={v:'reports'}; html=viewReports(); }
-  else if(parts[0]==='sp'){ CUR={v:'sp',mode:parts[1]||''}; html=SP.view(parts[1]); }
-  else if(parts[0]==='settings'){ CUR={v:'settings'}; html=viewSettings(); }
+  else if(parts[0]==='wi'){ CUR={v:'wi'}; html=WI.view(); }
+  else if(parts[0]==='sp'){ if(parts[1]==='edit'){ location.replace('#/settings/sp/ctx'); return; } CUR={v:'sp'}; html=SP.view(); }
+  else if(parts[0]==='settings'){ CUR={v:'settings',sub:parts[1]||'',sec:parts[2]||''}; html=viewSettings(CUR.sub,CUR.sec); }
   else { CUR={v:'home'}; html=viewHome(); }
   window.CUR=CUR; const app=$('#app'); app.innerHTML=html; if(CUR.v==='sp') SP.fit(); hydrateIcons(app); renderNav(); setTitle(); fillFY(); observeUnfold(app,quiet); if(!quiet) countUp(); else $$('#app [data-count]').forEach(e=>e.textContent=e.dataset.count); tick();
   watchStage();
   $('#fab').classList.toggle('show',CUR.v==='ap'&&CUR.page==='plans'&&AP.hasData());
   document.body.classList.remove('nav-open'); }
 window.appRender=q=>render(q);
-window.addEventListener('hashchange',()=>{ document.body.classList.remove('printing'); const p=location.hash.replace(/^#\/?/,'').split('/'); if(p[0]==='ap') AP.onRoute(p[1],p[2]); render(); window.scrollTo(0,0); });
+window.addEventListener('hashchange',()=>{ document.body.classList.remove('printing'); const p=location.hash.replace(/^#\/?/,'').split('/'); if(p[0]==='ap') AP.onRoute(p[1],p[2]); render(); window.scrollTo(0,0); const ed=$('#spEd'); if(ed&&p[0]==='settings') ed.scrollIntoView({block:'start'}); });
 function refreshKPI(){ const k=kpiDef(CUR.id), c=calc(k); $('#kStats').innerHTML=kStats(k,c); $('#kChart').innerHTML=chartSVG(k,c.rows);
   c.rows.forEach(r=>{ const el=$(`[data-mres="${r.m}"]`); if(el) el.textContent=fmt(r.v); }); $('#kHist').innerHTML=histTable(k,false);
   const tn=$('#tgtNow'); if(tn) tn.textContent='ปัจจุบัน: '+tgtText(k); clearTimeout(refreshKPI._t); refreshKPI._t=setTimeout(renderNav,400); }
@@ -3930,6 +4265,7 @@ function dimPrintHTML(id){ const d=dimById(id), ks=dimKpis(d), cs=dimChapters(d)
   if(d.na) h+=`<div class="pnote"><b>ไม่เกี่ยวข้องกับบริบทหน่วย</b> (หน่วยดูแลผู้ป่วยในระยะเฉียบพลัน ไม่มีผู้ป่วยฟอกเลือดประจำ): ${NA_KPIS.map(esc).join(' · ')}</div>`;
   const pl=[]; ks.forEach(o=>kS(o.k.id).plans.filter(p=>(p.a||'').trim()).forEach(p=>pl.push([o.k,p])));
   h+=`<div class="ps">แผนและกิจกรรม ปีงบประมาณ ${FY}</div>`+(pl.length?`<table class="pt"><thead><tr><th>ตัวชี้วัด</th><th>กิจกรรม</th><th>ผู้รับผิดชอบ</th><th>ระยะเวลา</th><th>สถานะ</th></tr></thead><tbody>${pl.map(([k,p])=>`<tr><td>${esc(k.name)}</td><td>${esc(p.a).replace(/\n/g,'<br>')}</td><td>${esc(p.who)}</td><td>${esc(p.when)}</td><td>${esc(p.st||PLAN_ST[0])}</td></tr>`).join('')}</tbody></table>`:'<p>ยังไม่มีแผนและกิจกรรมของตัวชี้วัดในมิตินี้</p>');
+  h+=`<div class="ps">แนวปฏิบัติ WI · SOP ของมิตินี้</div>`+WI.printRows(id);
   h+=`<div class="ps">บทจากคู่มือระบบงาน</div><table class="pt"><thead><tr><th class="c">บทที่</th><th>ชื่อบท</th><th>ข้ออ้างอิง</th><th class="c">ความพร้อม</th><th class="c">หลักฐาน</th></tr></thead><tbody>${cs.map(c=>`<tr><td class="c">${c.no}</td><td>${esc(c.title)}</td><td>HA ${esc(c.ha)} · NQA ${esc(c.nqa)}</td><td class="c">${chProgress(c)}%</td><td class="c">${chS(c.no).links.filter(l=>(l.u||'').trim()).length} รายการ</td></tr>`).join('')}</tbody></table>`;
   return h; }
 
@@ -3959,8 +4295,8 @@ function refreshAssess(st){ const d=draftOf(st), c=assessCalc(d); $$('[data-aex]
   c.gaps.forEach((g,i)=>{ const e=$(`[data-agap="${i}"]`); if(e) e.innerHTML=g==null?'':`<span class="${g<0?'gap-neg':'gap-ok'}">${g>0?'+':''}${g}</span>`; });
   $('#asPass').textContent=c.pass; const u=$('[data-ad="urgent"]'); if(u) u.placeholder=urgentAuto(d)||'ระบบเสนอจากข้อที่ต่ำกว่าระดับคาดหวัง'; }
 
-document.addEventListener('input',e=>{ const t=e.target, d=t.dataset; if(!t.closest('#app')) return; if(!ctxOK(d)) return;
-  if(d.sp!==undefined){ if(CUR.v==='sp') SP.onInput(t); return; }
+document.addEventListener('input',e=>{ const t=e.target, d=t.dataset; if(!t.closest('#app')) return; if(t.id==='wiQ'){ WI.setQ(t.value); return; } if(!ctxOK(d)) return;
+  if(d.sp!==undefined){ if(CUR.v==='sp'||(CUR.v==='settings'&&CUR.sub==='sp')) SP.onInput(t); return; }
   if(d.f!==undefined && CUR.v==='ch'){ chS(CUR.no).f[d.f]=t.value; if(t.classList.contains('inl')) t.size=Math.max(3,(t.value||t.placeholder).length+1); touch('chapters'); refreshCh(); }
   else if(d.ln!==undefined){ const [i,f]=d.ln.split(':'); const st=chS(CUR.no); if(st.links[+i]){ st.links[+i][f]=t.value; touch('chapters'); refreshCh(); } }
   else if(d.ad!==undefined){ const st=chS(CUR.no); draftOf(st)[d.ad]=t.value; touch('chapters'); if(d.ad==='exp') refreshAssess(st); }
@@ -3983,8 +4319,16 @@ document.addEventListener('change',e=>{ const t=e.target, d=t.dataset; if(!t.clo
 });
 document.addEventListener('click',e=>{ const j=e.target.closest('[data-jump]'); if(j){ e.preventDefault(); const el=document.getElementById(j.dataset.jump); if(el) el.scrollIntoView({behavior:'smooth',block:'start'}); return; }
   const b=e.target.closest('[data-act]'); if(!b) return; const a=b.dataset.act;
-  if(a.startsWith('sp-')){ if(a==='sp-print'||CUR.v==='sp') SP.act(a,b); return; }
-  if(a==='ext-save'||a==='ext-default'){ if(a==='ext-default') EXT.setUrls({}); else EXT.setUrls({kpi:$('#exKpi').value.trim(),risk:$('#exRisk').value.trim(),ro:$('#exRo').value.trim()}); toast('กำลังดึงข้อมูลจากระบบอื่น'); EXT.refresh().then(()=>render(true)); return; }
+  if(a.startsWith('wi-')){
+    if(a==='wi-assign') WI.assign(b.dataset.k);
+    else if(a==='wi-pick-dim') WI.pickDim(b.dataset.id);
+    else if(a==='wi-pick-ch'){ if(CUR.v==='ch') WI.pickCh(CUR.no); }
+    else if(a==='wi-type') WI.setType(b.dataset.t);
+    else if(a==='wi-nolink') toast('เรื่องนี้ยังไม่มีลิงก์เอกสารในคลังต้นฉบับ',1);
+    else if(a==='wi-sync'){ toast('กำลังดึงรายการจากคลังต้นฉบับ'); EXT.refresh().then(()=>{ if(CUR.v==='wi'||CUR.v==='d') render(true); }); }
+    return; }
+  if(a.startsWith('sp-')){ if(a==='sp-print'||CUR.v==='sp'||(CUR.v==='settings'&&CUR.sub==='sp')) SP.act(a,b); return; }
+  if(a==='ext-save'||a==='ext-default'){ if(a==='ext-default') EXT.setUrls({}); else EXT.setUrls({kpi:$('#exKpi').value.trim(),risk:$('#exRisk').value.trim(),ro:$('#exRo').value.trim(),wi:$('#exWi').value.trim()}); toast('กำลังดึงข้อมูลจากระบบอื่น'); EXT.refresh().then(()=>render(true)); return; }
   if(a==='api-test'){ const u=$('#apiIn').value.trim(), m=$('#apiMsg'); m.textContent='กำลังทดสอบ…';
     fetch(u+(u.includes('?')?'&':'?')+'action=ping').then(r=>r.json()).then(j=>{ m.textContent=j.ok?'เชื่อมต่อสำเร็จ':'เชื่อมต่อไม่สำเร็จ: '+(j.error||''); }).catch(()=>{ m.textContent='เชื่อมต่อไม่สำเร็จ ตรวจลิงก์และการตั้งค่าการเข้าถึง (ทุกคน)'; }); return; }
   if(a==='api-save'){ API=$('#apiIn').value.trim(); localStorage.setItem('hdsr_api',API); if(API){ allKeys().forEach(k=>pending.add(k)); remoteLoad(); } else setSync('local'); toast('บันทึกการตั้งค่าแล้ว'); return; }
